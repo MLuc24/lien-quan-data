@@ -2325,7 +2325,7 @@
       "Đấu sĩ"
     ],
     "lane": "Hỗ trợ",
-    "faction": "Vực hỗn mang\nNorman (từng)",
+    "faction": "Vực hỗn mang\nVương quốc Norman (từng)",
     "portrait": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8ac7305489de39cfaa10eb13f5a7824559bb7d0c7f2cc1.jpg",
     "searchKey": "arduin",
     "damageType": "Vật lý",
@@ -2589,10 +2589,10 @@
         [
           "Đại địa hồi huyết",
           "Giày kiên cường",
+          "Phù chú trường sinh",
+          "Khiên thánh quang",
           "Giáp Gaia",
-          "Giáp thống khổ",
-          "Khiên thất truyền",
-          "Giáp hộ mệnh"
+          "Nham thuẫn"
         ]
       ],
       "badges": [
@@ -2600,19 +2600,12 @@
         "Bơm máu",
         "Trói buộc",
         "Hấp huyết",
-        "Siêu hồi máu",
-        "Hấp huyết",
-        "Cố thủ",
-        "Ma chú",
-        "Nhạy bén",
-        "Sinh tồn"
+        "Cố thủ"
       ],
       "spells": [],
       "notes": [
-        "Bộ trang bị đề cử cho Arduin đi trợ thủ giúp tăng cường khả năng chống chịu và hồi phục từ nội tại. Tùy tình huống có thể đổi trang bị phụ trợ sang Đại địa mở trói hoặc Đại địa thần khiên; Giáp Gaia có thể đổi thành Huân chương Troy để cải thiện kháng phép và có thể cân nhắc lên Phù chú trường sinh là trang bị cuối khi về cuối trận.",
-        "Nếu Arduin đi semi đường đơn, hai trang bị cần thiết cho hắn ta là Thương Longinus và Áo choàng băng giá. Arduin cũng có thể đi rừng với Rìu Leviathan làm trấn phái, tuy nhiên lối chơi này ở LQM không phổ biến nếu so sánh với Hạ Hầu Đôn.",
-        "Có thể thay đổi phù hiệu nhánh sang Nhạy bén, Sinh tồn và/hoặc Cố thủ tùy tình huống. Mộc giáp cũng rất hợp để cải thiện khả năng hồi phục cho Arduin.",
-        "Phù hiệu phù hợp cho Arduin đi đường đơn; có thể đổi nhánh phụ sang Tương phản và Xuyên tâm để cải thiện sát thương đầu ra, đổi lại Arduin sẽ mỏng đi trong giao tranh."
+        "Bộ trang bị đề cử cho Arduin đi trợ thủ giúp tăng cường khả năng chống chịu và hồi phục từ nội tại. Tùy tình huống có thể đổi trang bị phụ trợ sang Đại địa mở trói hoặc Đại địa thần khiên; có thể lên Giáp thống khổ để lấy khả năng phản sát thương.",
+        "Có thể lên Siêu hồi máu ở nhánh phụ 2."
       ]
     },
     "balanceHistory": [],
@@ -5377,6 +5370,14 @@
         "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/59804.png",
         "thumb": "https://lienquan.garena.vn/wp-content/uploads/2026/11/305984head.jpg",
         "splash": "https://lienquan.garena.vn/wp-content/uploads/2026/11/59804.jpg"
+      },
+      {
+        "index": 5,
+        "name": "Bolt Baron Chúa tể sẩm sét",
+        "shortName": "Chúa tể sẩm sét",
+        "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/59805.png",
+        "thumb": "https://lienquan.garena.vn/wp-content/uploads/2026/11/305985head.jpg",
+        "splash": "https://lienquan.garena.vn/wp-content/uploads/2026/11/59805.jpg"
       }
     ],
     "stats": [
@@ -5468,8 +5469,8 @@
       "Chiều cao: Chưa rõ",
       "Nơi sinh: Chưa rõ",
       "Vai trò: Lữ khách ở Vương quốc Rồng",
-      "Khác: Bolt Baron hợp tác với Yue để tìm đường về. Bolt Baron dù không ở quê hương vẫn tuân theo cách thức và đạo nghĩa của mình để bảo vệ người dân thường.",
-      "Bí mật: Yue cảm nhận được khí tức \"đồng loại\" từ trên người Bolt Baron. Bolt Baron biết rằng Ming là một kẻ nguy hiểm và luôn cảnh giác với anh ta trong suốt hành trình của mình."
+      "Khác: Bolt Baron hợp tác với yue để tìm đường về. Bolt Baron dù không ở quê hương vẫn tuân theo cách thức và đạo nghĩa của mình để bảo vệ người dân thường.",
+      "Bí mật: Yue cảm nhận được khí tức \"đồng loại\" từ trên người Bolt Baron. Bolt Baron biết rằng ming là một kẻ nguy hiểm và luôn cảnh giác với anh ta trong suốt hành trình của mình."
     ],
     "lore": [
       "When Bolt Baron woke up, he saw a chaotic scene.",
@@ -5479,11 +5480,7 @@
       "The strong traveler from far away saved the village. This story quickly reached the ears of the tenth princess of the Dragon Kingdom - Yue.",
       "She sought out Bolt Baron and wanted to form an alliance with him. Yue hoped that he could help her settle the chaos caused by the anomaly in the Dragon Kingdom and help her gain merit. In return, Yue would use all his resources to find a way to bring him back home. Bolt Baron thought carefully and accepted this deal. This time before leaving this place, perhaps he could achieve the ideal he had always wanted to achieve."
     ],
-    "trivia": [
-      "Bolt Baron/Tư Không Chấn từ Liên Quân Mobile/Vương Giả Vinh Diệu được làm lại ngoại hình thành Devara ở Honor of Kings Global nhằm phỏng theo vị thần Indra trong đạo Hindu ở Ấn Độ.",
-      "Indra (tiếng Phạn: इन्द्र, tiếng Pali: Indā, chữ Hán: , tiếng Hán trung cổ: ʔɪndɑlɑ, Hán Việt: Nhân Đà La) hay còn gọi là Đế Thích Thiên (/帝释天, Dìshìtiān), giản lược là Đế Thích (/帝释, Dìshì) là vị thần của sấm sét và là một trong những vị thần tối cao của tôn giáo Vệ Đà cổ (吠陀宗教), nay là đạo Hindu (Ấn Độ giáo). Theo truyền thuyết, Indra là con của thần bầu trời (Dyauspitr) và nữ thần đất (Prithvi).",
-      "Sau khi được sinh ra nhờ uống được thứ rượu thần là soma, Indra bỗng dưng cao lớn và có sức mạnh khủng khiếp làm cho cha mẹ mình quá sợ hãi nên bỏ chạy; họ chạy mãi nhưng lại chạy theo 2 hướng khác nhau nên trời và đất mới cách xa nhau như hôm nay và khoảng không gian to lớn thì lại thuộc quyền cai quản của thần Indra. Indra còn được xem như là một vị thần chiến tranh, những người chiến binh thời xưa rất tôn thờ vị thần này. Theo mô tả, ông được xem là vua của các vị thần. Ông mang trong mình một ngàn con mắt (do bị trúng lời nguyền của đạo sĩ Gotama) và xuất hiện với con vật cưỡi là bạch tượng (1 con voi trắng) với binh khí là kim cương chử."
-    ],
+    "trivia": [],
     "build": {
       "itemSets": [
         [
@@ -5493,14 +5490,6 @@
           "Băng nhẫn Skadi",
           "Gươm hiền triết",
           "Quyền trượng Rhea"
-        ],
-        [
-          "Giày du mục",
-          "Thập Tự Kiếm",
-          "Chùy băng sương",
-          "Ma pháp trường bào",
-          "Giáp thống khổ",
-          "Thương khung kiếm"
         ],
         [
           "Gươm Loki",
@@ -5525,9 +5514,8 @@
         "Tê tái"
       ],
       "notes": [
-        "Bộ trang bị phổ biến cho Bolt Baron đi đường đơn giúp tăng tốc đánh và cải thiện sát thương cho các đòn đánh thường cũng như khả năng hồi phục của bản thân.",
-        "Sát thương phép của Bolt Baron sẽ giảm đi đôi chút với lối lên đồ semi này, bù lại khả năng chống chịu có thể được cải thiện trong giao tranh và Chùy băng sương cũng có thể khiến kẻ địch bị làm chậm liên tục.",
-        "Bộ trang bị cho Bolt Baron đi rừng nếu đội hình thiếu sát thương phép, đặc biệt là để khắc chế trực diện vào khả năng miễn nhiễm sát thương vật lý của Stuart.",
+        "Bộ trang bị phổ biến cho Bolt Baron đi đường đơn giúp tăng tốc đánh và cải thiện sát thương cho các đòn đánh thường cũng như khả năng hồi phục của bản thân. Có thể thay thế thành các trang bị như Ma pháp trường bào, Khiên thánh quang, Thương khung kiếm hay Giáp thống khổ để cải thiện khả năng chống chịu, hoặc Chùy băng sương để bổ sung khả năng làm chậm kẻ địch khi đánh thường.",
+        "Bộ trang bị cho Bolt Baron đi rừng.",
         "Gầm thét là công cụ hiệu quả cho Bolt Baron khi đi đường đơn để cải thiện sát thương lẫn hồi phục trong giao tranh."
       ]
     },
@@ -6129,7 +6117,7 @@
       "Sát thủ"
     ],
     "lane": "Đi rừng",
-    "faction": "Tân liên hiệp",
+    "faction": "Vương quốc Norman",
     "portrait": "https://lienquan.garena.vn/wp-content/uploads/2024/05/769a9fe6cb9b9725127a094bb6dd36545f0ed6543592e1.jpg",
     "searchKey": "butterfly",
     "damageType": "Vật lý",
@@ -6160,7 +6148,8 @@
         "icon": "https://lienquan.garena.vn/wp-content/uploads/2024/05/539eac97d51df1d9b8cbd53b4f504f28583f9b96065981.png",
         "effects": [
           "Vật lý",
-          "Tăng tốc"
+          "Tăng tốc",
+          "Lá chắn"
         ]
       },
       {
@@ -6171,6 +6160,7 @@
         "icon": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e36b5b93879dd38e763ad069e0421b80583f9bb00362b1.png",
         "effects": [
           "Vật lý",
+          "Phép",
           "Làm chậm"
         ]
       },
@@ -6182,6 +6172,7 @@
         "icon": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6678d992aeba66041ec7d4980756df7d583f9bcc06a9e1.png",
         "effects": [
           "Vật lý",
+          "Chuẩn",
           "Dịch chuyển"
         ]
       }
@@ -12657,23 +12648,23 @@
         [
           "Đại địa hồi huyết",
           "Giày Hermes",
-          "Khiên huyền thoại",
-          "Huân chương Troy",
+          "Khiên thánh quang",
           "Phù chú trường sinh",
-          "Giáp hộ mệnh"
+          "Nham thuẫn",
+          "Huân chương Troy"
         ]
       ],
       "badges": [
         "Nhạy bén",
-        "Bơm máu",
+        "Sinh tồn",
         "Trói buộc",
         "Hấp huyết",
         "Mật ngữ"
       ],
       "spells": [],
       "notes": [
-        "Bộ trang bị chống chịu cho Grakk, chỉ cần một cú Xích ma quái chuẩn xác là đồng đội sẽ lao vào hội đồng khiến chủ lực phe địch bốc hơi. Giày Hermes giúp Grakk đảo đường nhanh hơn, có thể thay sang Đại địa mở trói và/hoặc Giày kiên cường nếu gặp phải nhiều khống chế cứng. Có thể cân nhắc các trang bị khác ở 2 slot cuối như Giáp thống khổ và Khiên thất truyền.",
-        "Có thể đổi phù hiệu chính sang Sinh tồn và/hoặc Mộc giáp.",
+        "Bộ trang bị đi trợ thủ đem lại khả năng chống đỡ sát thương ổn áp cho Grakk; chỉ cần một cú Xích ma quái chuẩn xác là đồng đội sẽ lao vào hội đồng khiến chủ lực phe địch bốc hơi. Giày Hermes giúp Grakk đảo đường nhanh hơn, có thể thay sang Đại địa mở trói và/hoặc Giày kiên cường nếu gặp phải nhiều khống chế cứng. Có thể cân nhắc các trang bị khác ở 2 slot cuối như Giáp thống khổ và Khiên thất truyền.",
+        "Có thể đổi phù hiệu chính sang Canh gác và/hoặc Mộc giáp.",
         "Phù hiệu Mật ngữ là công cụ hiệu quả cho Grakk để giảm thời gian hồi của Tốc biến và dễ dàng tạo ra các pha thay đổi vị trí của Nuốt chửng trong giao tranh tổng đề phòng kẻ địch chạy thoát."
       ]
     },
@@ -23229,8 +23220,8 @@
         "Bộc phá"
       ],
       "notes": [
-        "Bộ trang bị cho Paine trong vai trò đi rừng mang lại công phép cùng tốc đánh lớn giúp bắt lẻ chủ lực kẻ địch dễ dàng, đặc biệt là để khắc chế trực diện khả năng miễn nhiễm sát thương vật lý của Stuart. Nếu kẻ địch ít giáp phép có thể dừng lại ở Mặt nạ ma quái.",
-        "Paine cũng có thể được trọng dụng ở đường tà thần và đường giữa, đặc biệt ở các bậc hạng cao. Tuy nhiên đừng quên rằng đây là chất tướng sát thủ và việc mù quáng lao vào giao tranh với chiêu cuối nếu kẻ địch tập trung đông có thể trở thành con dao hai lưỡi: hoặc chúng sẽ nằm xuống, hoặc Paine sẽ lên bảng đếm số trong chớp mắt.",
+        "Bộ trang bị cho Paine trong vai trò đi rừng mang lại công phép cùng tốc đánh lớn giúp bắt lẻ chủ lực kẻ địch dễ dàng, đặc biệt là để khắc chế trực diện khả năng miễn nhiễm sát thương vật lý của Stuart. Nếu kẻ địch ít giáp phép có thể dừng lại ở Mặt nạ ma quái. Có thể thay thế Sách thánh bằng Vương miện Hecate để tăng mạnh công phép, đổi lại Paine sẽ rất mỏng manh.",
+        "Paine cũng có thể được trọng dụng ở đường tà thần và đường giữa, đặc biệt ở các bậc hạng cao. Tuy nhiên đừng quên rằng do là tướng sát thủ, việc mù quáng lao vào giao tranh với chiêu cuối nếu kẻ địch tập trung đông có thể trở thành con dao hai lưỡi: hoặc chúng sẽ nằm xuống, hoặc Paine sẽ tự tiễn mình lên bảng đếm số trong chớp mắt.",
         "Ma chú giúp Paine tối đa hóa sát thương gây ra, còn Thánh thuẫn sẽ mang lại lá chắn cùng hút máu phép nếu chẳng may bị tấn công.",
         "Trừng trị là phép bổ trợ không thể thiếu khi đi rừng; nếu đi đường trên hoặc đường giữa thì có thể lên Bộc phá."
       ]
@@ -30669,6 +30660,14 @@
         "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/13316.png",
         "thumb": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013316head.jpg",
         "splash": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13316.jpg"
+      },
+      {
+        "index": 16,
+        "name": "Valhein Chiến Thần Ẩm Thực",
+        "shortName": "Chiến Thần Ẩm Thực",
+        "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/13317.png",
+        "thumb": "https://lienquan.garena.vn/wp-content/uploads/2026/11/3013317head.jpg",
+        "splash": "https://lienquan.garena.vn/wp-content/uploads/2026/11/13317.jpg"
       }
     ],
     "stats": [
