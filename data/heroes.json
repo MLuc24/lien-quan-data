@@ -299,7 +299,7 @@
       "Nơi sinh: Đảo Sương mù",
       "Vai trò: Kunoichi, Hanzo",
       "Khác: Airi luôn tin rằng quang minh sẽ đánh bại hắc ám. Tuy là Hanzo nhưng tất cả việc lớn nhỏ trên đảo đều do bản thân Airi tự làm.",
-      "Bí mật: Quên mất tên mình nhưng vẫn nhớ đến nụ cười của nàng. Airi chăm sóc Aoi như chị chăm em gái vậy. Dưới sự góp ý của Tachi, Airi đã chọn song kiếm làm vũ khí của mình."
+      "Bí mật: Airi vẫn luôn tin tưởng Hayate dù rằng hắn đã phản bội Đảo Sương mù. Airi chăm sóc aoi như chị chăm em gái vậy. Dưới sự góp ý của tachi, Airi đã chọn song kiếm làm vũ khí của mình."
     ],
     "lore": [
       "Dragons dwelled inside the body of their newest descendant, Airi the Kunoichi. Her every breath seemed to exhibit the power of dragons.",
@@ -327,9 +327,9 @@
         "Dư ảnh",
         "Cường công",
         "Ma tính",
-        "Siêu hồi máu",
+        "Shm",
         "Uy áp",
-        "Siêu hồi máu",
+        "Shm",
         "Uy áp",
         "Luyện kim",
         "Dư ảnh",
@@ -337,9 +337,8 @@
       ],
       "spells": [],
       "notes": [
-        "Bộ trang bị đi đường đơn cho Airi. Nhờ nội tại gây sát thương chuẩn trừ thẳng vào máu của mục tiêu, các trang bị xuyên giáp là không cần thiết; thay vào đó Airi cần nhiều công vật lý và giảm hồi chiêu nhất có thể để tập trung dồn sát thương vào mục tiêu từ đòn đánh thường cường hóa. Liềm đoạt mệnh giúp Airi băng càn trong giao tranh tổng và Thương khung kiếm giúp gia tăng miễn thương cho bản thân. Có thể cân nhắc Đao truy hồn nếu đối phương có nhiều vị tướng hồi phục khỏe. Đối với giày thì có thể lên ngay Giày thuật sĩ từ đầu để lấy giảm hồi chiêu, nhưng cần đánh cẩn trọng và đổi sang giày kháng hiệu ứng về sau nhằm tránh bị kẻ địch dồn khống chế.",
-        "Có thể thay đổi phù hiệu trung tâm thành 3=24 để cải thiện sát thương đầu ra.",
-        "Đem theo Luyện kim có thể giúp Airi dễ dàng farm vàng và lên đồ sớm, từ đó tạo lợi thế cho đồng đội."
+        "Bộ trang bị gợi ý cho Airi đi đường đơn, đảm bảo khả năng trao đổi đường ổn định với đấu sĩ đối phương. Nhờ nội tại gây sát thương chuẩn trừ thẳng vào máu của mục tiêu, các trang bị xuyên giáp là không cần thiết; thay vào đó Airi cần nhiều công vật lý và giảm hồi chiêu nhất có thể để tập trung dồn sát thương vào mục tiêu từ đòn đánh thường cường hóa. Liềm đoạt mệnh giúp Airi băng càn trong giao tranh tổng và Thương khung kiếm giúp gia tăng miễn thương cho bản thân. Có thể cân nhắc Đao truy hồn nếu đối phương có nhiều vị tướng hồi phục khỏe. Đối với giày thì có thể lên ngay Giày thuật sĩ từ đầu để lấy giảm hồi chiêu, nhưng cần đánh cẩn trọng và đổi giày trong giai đoạn sau nhằm tránh bị kẻ địch dồn khống chế.",
+        "Có thể thay đổi phù hiệu trung tâm thành Ma chú để cải thiện sát thương đầu ra. Mặt khác nếu đem theo Luyện kim có thể giúp Airi dễ dàng farm vàng và lên trang bị sớm."
       ]
     },
     "balanceHistory": [
@@ -718,7 +717,7 @@
         "Tốc biến"
       ],
       "notes": [
-        "Bộ trang bị cho Aleister đi đường giữa, khả năng áp chế từ chiêu cuối là công cụ quan trọng để tạo đột biến trong giao tranh hoặc bắt lẻ kẻ địch tạo thời cơ cho đồng đội tung đòn kết liễu; đặc biệt do là áp chế nên Aleister có thể trói chặt các vị tướng với khả năng miễn khống kéo dài như flo, chaugnar và toro, hoặc các tướng hổ báo với khả năng lả lướt liên tục như zata và nakroth khiến chúng chỉ biết đứng nhìn và chịu trận. Có thể lên Giày Hermes để đảo đường một cách thuận tiện hơn.",
+        "Bộ trang bị cho Aleister đi đường giữa, chiêu cuối của vị tướng này là công cụ quan trọng để tạo đột biến trong giao tranh hoặc bắt lẻ kẻ địch tạo thời cơ cho đồng đội tung đòn kết liễu; đặc biệt do là áp chế nên Aleister có thể trói chặt các vị tướng với khả năng miễn khống kéo dài như flo, chaugnar và toro, hoặc các tướng hổ báo với khả năng lả lướt liên tục như zata và nakroth khiến chúng chỉ biết đứng nhìn và chịu trận. Có thể lên Giày Hermes để đảo đường một cách thuận tiện hơn.",
         "Bộ trang bị đi trợ thủ cho Aleister, nhường lại vị trí sốc sát thương phép cho một pháp sư đường giữa khác để nâng cao khả năng chống chịu khi mở giao tranh bằng chiêu cuối.",
         "Có thể chọn giữa lên Thánh thuẫn nếu muốn đi đường giữa, hoặc Du hiệp khi đi trợ thủ để bản thân cứng cáp hơn."
       ]
@@ -1061,7 +1060,7 @@
       ],
       "notes": [
         "Bộ trang bị đi trợ thủ cho Alice giúp mang đến công phép lớn và giảm hồi chiêu ổn định, không chỉ sát thương mà lượng lá chắn để bảo vệ đồng đội đến từ chiêu 2 có thể được cải thiện một cách rõ rệt, có thể gây khó dễ nhất định cho kẻ địch nếu chúng thiếu khả năng gây sát thương chuẩn. Về cuối trận nên lên nốt Trượng hỗn mang nếu đối phương đã lên giáp phép.",
-        "Bộ trang bị đi đường giữa cho Alice, phổ biến hơn khi đấu giải chuyên nghiệp. Khả năng dọn lính của Alice khá kém do không phải một pháp sư thuần túy và do đó cần đồng đội yểm trợ ngay từ đầu game nếu muốn chơi vị tướng này hiệu quả; đổi lại lá chắn cung cấp từ chiêu 2 sẽ dày hơn đáng kể so với đi trợ thủ, vừa là công cụ hiệu quả để chống lại sát thương bùng nổ từ những kẻ địch như zata vừa giúp những đồng minh băng càn mạnh mẽ như butterfly có thể yên tâm bay nhảy giữa đội hình kẻ địch. Có thể lên Ngọc đại pháp sư để lấy thêm máu giúp sinh tồn hiệu quả hơn."
+        "Bộ trang bị đi đường giữa cho Alice, phổ biến hơn ở các bậc hạng cao và thi đấu chuyên nghiệp. Khả năng dọn lính của Alice khá kém do không phải một pháp sư thuần túy và do đó cần đồng đội yểm trợ ngay từ đầu game nếu muốn chơi vị tướng này hiệu quả; đổi lại lá chắn cung cấp từ chiêu 2 sẽ dày hơn đáng kể so với đi trợ thủ, vừa là công cụ hiệu quả để chống lại sát thương bùng nổ từ những kẻ địch như zata vừa giúp những đồng minh băng càn mạnh mẽ như butterfly có thể yên tâm bay nhảy giữa đội hình kẻ địch. Có thể lên Ngọc đại pháp sư để lấy thêm máu giúp sinh tồn hiệu quả hơn."
       ]
     },
     "balanceHistory": [],
@@ -2269,8 +2268,8 @@
       "Chiều cao: 155cm",
       "Nơi sinh: Đảo Sương mù",
       "Vai trò: Ninja",
-      "Khác: Aoi chỉ khóc trong vòng tay của Airi. Màu tóc vàng của Aoi rất nổi bật bởi vì cô bé là con lai.",
-      "Bí mật: Aoi thường chê bạn học yếu nhưng lúc cần thiết thì vẫn bảo vệ họ. Aoi không thích kẻ khác nhắc đến cha nàng. Tuy là đồng đội nhưng tính cách của Tachi và Aoi khác hẳn nhau."
+      "Khác: Aoi chỉ khóc trong vòng tay của airi. Màu tóc vàng của Aoi rất nổi bật bởi vì cô là con lai.",
+      "Bí mật: Aoi thường chê bạn học yếu nhưng lúc cần thiết thì vẫn bảo vệ họ. Aoi không thích kẻ khác nhắc đến cha nàng. Tuy là đồng đội nhưng tính cách của tachi và Aoi khác hẳn nhau."
     ],
     "lore": [
       "Aoi is of mixed race.",
@@ -3202,7 +3201,7 @@
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Tư tế sư tử",
       "Khác: Khi còn bé, Arum từng cứu một chú sư tử tên là Leo. Arum là nhân loại duy nhất trong trảo tộc sư tử.",
-      "Bí mật: Sau khi trở thành tư tế của thú tộc, Arum đã nhận được sự hoan nghênh của Tel'Annas. Arum thường ẩn trong bóng tối nhìn cha già kinh doanh tiệm bánh mỳ trong tiểu trấn. Arum cùng anh em nhà TeeMee là bạn bè tốt."
+      "Bí mật: Sau khi trở thành tư tế của thú tộc, Arum đã nhận được sự hoan nghênh của telannas. Arum thường ẩn trong bóng tối nhìn cha già kinh doanh tiệm bánh mỳ trong tiểu trấn. Arum cùng anh em nhà teemee là bạn bè tốt."
     ],
     "lore": [
       "Arum hailed from a small town on the edge of the Free Federation. She loved nothing more than eating cheese bread made by her father, playing with the small animals in the forest secretly, and she even saved a cute lion cub once. To her, life was going to continue in such a fashion forever. At her coming-of-age party, Arum set eyes on the hideous man for the first time, and it was then made known to her that he intended to marry her. She looked to her father in mute appeal, but saw that her old man's eyes were filled with tears, anger, and helplessness. With the birthday song still ringing in her ears, Arum fle towards Afata without looking back. She didn't want to, but fear triumphed. She was angry that she was placed in such a position and yearned for power to be free. Rumor had it that there was an infinite amount of power to be found in Afata. The forest was far from friendly, and it tested the limits of this out-of-depth outsider again and again. It was on such an occasion when the stepped tenacious Arum stood up for herself again that she met Leo for the first times. Leo was a lion with a faint blue glow. He stood under a giant tree and stared at Arum calmly. Arum picked up a stick from the ground and prepared herself to fight. \"You want to be free,\" Leo spoke slowly, speaking in words that Arum could understand, \"but you're still far too weak.\" \"I know_ but I can't give up...\" Arum was a little surprised to see Leo speak, but replied anyway. \"I can give you the strength you seek,\" Leo stepped forward and continued, \"but there are condition \"What conditions?\" Arum asked. \"Become a lion priestess and break the bonds of darkness.\" Leo said after a pause, \"After that, you can have what your heart desires most\" ...\" Arum was silent for a while, then raised her head and asked, \"Why me?\" \"Maybe it's fate, or maybe there's something in you that's similar to us—that we all need strength to gain our freedom.\" Upon hearing Leo's answer, a slight shiver ran through Arum's body. \"Well, have you decided?\" Asked Leo again Arum nodded and look forest she called her home becoming steadfast. She and disappeared with him into the depths of the forest"
@@ -3214,16 +3213,16 @@
           "Đại địa hồi huyết",
           "Giày kiên cường",
           "Giáp Gaia",
-          "Giáp thống khổ",
-          "Khiên thất truyền",
-          "Phù chú trường sinh"
+          "Khiên thánh quang",
+          "Phù chú trường sinh",
+          "Khiên thất truyền"
         ]
       ],
       "badges": [
         "Canh gác",
         "Bơm máu",
         "Mộc giáp",
-        "Siêu hồi máu",
+        "Shm",
         "Hấp huyết"
       ],
       "spells": [],
@@ -3787,13 +3786,12 @@
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Học sinh Carano",
       "Khác: Ata yêu thích gym, mỗi ngày chí ít dùng 5h để rèn luyện thân thể. Ata tinh thông nguyên tố thủy đến mức có thể nghe lời thì thầm của đại dương.",
-      "Bí mật: Ata không thể nào đọc sách quá nổi 10 phút. Ata rất thích ăn hàng và thích nhất là món thăn bò nướng bơ tỏi. Ata thích được ở bên cạnh cô gái cũng đơn thuần như hắn."
+      "Bí mật: Ata không thể nào đọc sách quá nổi 10 phút. Ata rất thích ăn hàng và thích nhất là món thăn bò nướng bơ tỏi. Ata thích được ở bên cạnh cô gái cũng đơn thuần như mình."
     ],
     "lore": [],
     "trivia": [
-      "Khác với Tôn Ngộ Không là biểu tượng được biết đến phổ biến trong phạm vi toàn cầu, và Liên Quân lẫn VGVD đều có sự xuất hiện của tướng wukong, thì hầu hết các nhân vật khác trong Tây Du Ký như Trư Bát Giới hay Ngưu Ma Vương đều không được phép đưa vào HoK Global theo cách thông thường do các vấn đề về bản quyền và văn hóa.",
-      "Trư Bát Giới là một yêu quái lợn, thiết kế và truyền thuyết của nhân vật này có thể gây ra những sự nhạy cảm không cần thiết về vấn đề tôn giáo, đặc biệt là ở các quốc gia Hồi giáo nơi lợn bị coi là ô uế. Do đó, vị tướng Ata trở thành sự thay thế cho Bát Giới ở cả HoK Global và Liên Quân Mobile.",
-      "Ngoài ra, Ngưu Ma Vương (bản gốc của lumburr) cũng được lấy hình tượng dựa trên loài bò, và vì chúng là loài linh thiêng ở các quốc gia như Ấn Độ, việc đưa một nhân vật như vậy vào game rồi phát hành ở những thị trường này cũng có thể khiến nhà phát hành vướng vào rắc rối không đáng có, chứ chưa cần nói đến việc đây là một tướng đỡ đòn. Bản thân Ngưu Ma Vương khi được phát hành tại HoK Global cũng có cho mình một ngoại hình hoàn toàn khác biệt với tên gọi Lapulapu. (Tuy nhiên cũng có thể là do vị tướng toro được gọi bằng tên Ngưu Ma Vương ở máy chủ Đài Loan nên mới dẫn đến sự thay đổi ngoại hình này nhằm tránh xung đột giữa tên gọi các vị tướng ở các game khác nhau.)"
+      "Khác với Tôn Ngộ Không là biểu tượng được biết đến phổ biến trong phạm vi toàn cầu, và Liên Quân lẫn VGVD đều có sự xuất hiện của tướng wukong, thì hầu hết các nhân vật khác trong Tây Du Ký như Trư Bát Giới đều không được phép đưa vào máy chủ Global của VGVD theo cách thông thường do các vấn đề về bản quyền và văn hóa.",
+      "Trư Bát Giới dựa trên hình tượng của loài lợn, do đó việc đưa nhân vật này vào game ở nước ngoài có thể bị kiểm duyệt rất gắt gao. Do đó, vị tướng Ata trở thành sự thay thế cho Bát Giới ở Honor of Kings Global."
     ],
     "build": {
       "itemSets": [
@@ -4117,11 +4115,11 @@
       "spells": [],
       "notes": [
         "Bộ trang bị đề cử cho Aya đi trợ thủ giúp mang lại lượng lá chắn cùng sát thương cấu rỉa mạnh mẽ cho đồng đội, đồng thời mang lại nhiều giảm hồi chiêu nhất có thể để thường xuyên thi triển chiêu thức trong giao tranh. Có thể bỏ qua giày để lên ngay Sách truy hồn từ giai đoạn sớm và lên Sách thánh về cuối trận, nhưng lựa chọn này khá rủi ro và không mang lại nhiều giảm hồi chiêu cũng như tốc chạy trong trường hợp đồng minh bị hạ gục khiến Aya bị cưỡng chế rời khỏi và phải cố tháo chạy.",
-        "Lựa chọn hàng đầu cho Aya khi leo lên để bảo kê đồng minh bằng chiêu 2 là xạ thủ, tuy nhiên các tướng đấu sĩ và sát thủ có bản năng \"ăn thịt\" và phải thường xuyên lao vào đối thủ như nakroth, billow hay thậm chí là flo và butterfly cũng là một lựa chọn ổn áp cho nàng sóc nhỏ. (Nhưng đừng leo lên đầu các tướng tàng hình như kaine hay wukong để khiến vị trí của họ bị lộ và khiến họ bị hạ gục đầy cay đắng.)",
+        "Lựa chọn hàng đầu cho Aya khi leo lên để bảo kê đồng minh bằng chiêu 2 là xạ thủ, tuy nhiên các tướng đấu sĩ và sát thủ có bản năng \"ăn thịt\" và phải thường xuyên lao vào đối thủ như nakroth, billow hay thậm chí là flo và butterfly cũng là một lựa chọn ổn áp cho nàng sóc nhỏ. (Nhưng đừng leo lên đầu các tướng tàng hình như kaine hay sinestrea để khiến vị trí của họ bị lộ và khiến họ bị hạ gục đầy cay đắng.)",
         "Tuy nhiên đừng quên rằng trận đấu không chỉ có mỗi bạn với người chơi đi rừng. Đối phương có 5 người và đội bạn cũng thế, và không chỉ vị trí đi rừng mà tất cả người chơi đều cần một Aya biết bảo kê và tung chiêu chính xác. Đặc biệt đừng \"bỏ rơi AD\" và đi với rừng từ đầu đến cuối trận, mặc kệ xạ thủ team mình sống chết hay bị ép đường ra sao.",
         "Bộ trang bị cho Aya đi đường giữa, phổ biến hơn đáng kể ở rank cao và đấu chuyên nghiệp so với các bậc hạng thấp. Aya sẽ đóng vai trò là tướng pháp sư trong đội hình với lối lên đồ này và có thể phối hợp cực kỳ tốt với các vị tướng trâu bò trong đội hình như toro hay taara, giúp các vị tướng này vừa chống chịu và hồi phục khỏe lại vừa có lá chắn đủ hữu dụng trong giao tranh.",
         "Ma tính mang lại giảm hồi chiêu cho Aya sau khi tung chiêu cuối, còn Thần quang sẽ giúp cải thiện sát thương.",
-        "<s>Đương nhiên bạn có thể mang theo Bộc phá để giành hết phần lớn mạng hạ gục về mình, nhưng lối chơi này rất \"sv\" và không nên áp dụng nếu bạn muốn chơi nghiêm túc thay vì bị đồng đội gọi là động vật đi bằng bốn chân.</s>"
+        "<s>Đương nhiên bạn có thể mang theo Bộc phá để giành hết phần lớn mạng hạ gục về mình, nhưng lối chơi này rất bẩn và không nên áp dụng nếu bạn muốn chơi nghiêm túc thay vì bị đồng đội gọi là động vật đi bằng bốn chân.</s>"
       ]
     },
     "balanceHistory": [
@@ -4359,7 +4357,7 @@
       "Nơi sinh: Helios",
       "Vai trò: Tân thần quốc chủ",
       "Khác: Nghi thức của Azzen'Ka bị gián đoạn đã buộc nàng phải cộng sinh với thần khí đã tổn hại. Khi Azzen'Ka nổi giận, những hạt cát sẽ rơi ra từ các vết nứt trên cơ thể.",
-      "Bí mật: Azzen'Ka lợi dụng mưu kế của Aleister để thúc đẩy kế hoạch của mình. Volkath cùng ma tộc đã giúp đỡ Azzen'Ka; để đổi lấy sự trợ giúp này, Vực hỗn mang sẽ có cách để vượt qua Trường thành ma pháp và đánh thẳng vào Tháp quang minh. Thần lực mà Azzen'Ka mưu toan cướp đoạt đã khiến Edras trong trạng thái năng lượng quay trở về lại Athanor."
+      "Bí mật: Azzen'Ka lợi dụng mưu kế của Aleister để thúc đẩy kế hoạch của mình. volkath cùng ma tộc đã giúp đỡ Azzen'Ka; để đổi lấy sự trợ giúp này, Vực hỗn mang sẽ có cách để vượt qua Trường thành ma pháp và đánh thẳng vào Tháp quang minh. Thần lực mà Azzen'Ka mưu toan cướp đoạt đã khiến edras trong trạng thái năng lượng quay trở về lại Athanor."
     ],
     "lore": [],
     "trivia": [
@@ -4373,7 +4371,7 @@
           "Trượng băng",
           "Sách Truy Hồn",
           "Trượng hỗn mang",
-          "Sách thánh"
+          "Vương miện Hecate"
         ]
       ],
       "badges": [
@@ -4539,7 +4537,7 @@
       "Nơi sinh: Rừng nguyên sinh",
       "Vai trò: Chiến binh",
       "Khác: Baldum là người chứng kiến lịch sử nhiều đời của Rừng nguyên sinh. Có thể chạy liên tục 10 ngày không mệt bởi vì Baldum là nhân mã.",
-      "Bí mật: Baldum và Y'bneth là bạn tốt dù cả hai chưa gặp mặt vài trăm năm rồi. Baldum từng gọi vua tinh linh là thằng nhóc. Sức mạnh totem đến từ chiêu cuối của Baldum dường như không đến từ thế giới này."
+      "Bí mật: Baldum và ybneth là bạn tốt dù cả hai chưa gặp mặt vài trăm năm rồi. Baldum từng gọi vua tinh linh là thằng nhóc. Sức mạnh totem đến từ chiêu cuối của Baldum dường như không đến từ thế giới này."
     ],
     "lore": [
       "He had bones like steel and muscles like boulders. He was stout, righteous and agile, with strength that rival the gods.",
@@ -4561,7 +4559,7 @@
         [
           "Đại địa hồi huyết",
           "Giày kiên cường",
-          "Khiên thất truyền",
+          "Khiên thánh quang",
           "Phù chú trường sinh",
           "Giáp thống khổ",
           "Giáp Gaia"
@@ -4580,7 +4578,7 @@
       "notes": [
         "Tùy tình huống có thể đổi sang các trang bị khác như Đại địa mở trói và Huân chương Troy.",
         "Có thể đổi phù hiệu nhánh sang Canh gác để gia tăng kháng hiệu ứng cho bản thân. Mật ngữ là phù hiệu nhánh cần có để giảm thời gian chờ của Tốc biến.",
-        "Tốc biến là công cụ hiệu quả để nâng cao khả năng bắt được chủ lực đối phương bằng Vật tổ vỗ tất."
+        "Tốc biến là công cụ hiệu quả để nâng cao khả năng bắt được chủ lực đối phương bằng chiêu 1."
       ]
     },
     "balanceHistory": [],
@@ -4634,8 +4632,7 @@
         "description": "Lướt về phía trước vung chùy bổ xuống mục tiêu, gây sát thương và tạo pháp trận hất tung mục tiêu",
         "icon": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2.png",
         "effects": [
-          "Vật lý",
-          "Sát thương"
+          "Vật lý"
         ]
       },
       {
@@ -4823,7 +4820,7 @@
     ],
     "lore": [],
     "trivia": [
-      "Tôn Sách (bản gốc của Bijan) trong lịch sử có vợ là Đại Kiều (bản gốc của rouie) và em gái là Tôn Thượng Hương (bản gốc của violet). Dù cốt truyện của hai vị tướng này và Bijan không liên quan gì đến nhau, trang phục đôi của Tôn Sách - Tôn Thượng Hương vẫn được chuyển giao từ Vương Giả Vinh Diệu sang Liên Quân Mobile và trong thời gian sắp tới sẽ là bộ đôi trang phục Valentine giữa Tôn Sách và Đại Kiều.",
+      "Tôn Sách (bản gốc của Bijan) trong lịch sử có vợ là Đại Kiều (bản gốc của rouie) và em gái là Tôn Thượng Hương (bản gốc của violet). Dù cốt truyện của hai vị tướng này và của Bijan không liên quan gì đến nhau, trang phục đôi của Tôn Sách - Tôn Thượng Hương vẫn được chuyển giao từ Vương Giả Vinh Diệu sang Liên Quân Mobile và trong thời gian sắp tới sẽ là bộ đôi trang phục Valentine giữa Tôn Sách và Đại Kiều.",
       "Bijan hiện là tướng cuối cùng trong Liên Quân Mobile đến thời điểm hiện tại được trau chuốt kỹ càng về ngoại hình lẫn hình ảnh bộ kỹ năng tách biệt hoàn toàn khỏi Vương Giả Vinh Diệu; các tướng ra sau đó bắt đầu bước vào giai đoạn chuyển giao hoàn toàn từ game gốc (biron, boltbaron, charlotte, dolia, dyadia, erin, Flowborn XT & PS, heino và ming) hoặc thay đổi ngoại hình nhưng giữ lại những chi tiết cơ bản trong hình ảnh bộ kỹ năng (như billow, edras, goverra hay tamyn)."
     ],
     "build": {
@@ -4869,7 +4866,7 @@
       "Sát thủ"
     ],
     "lane": "Đi rừng",
-    "faction": "Tân liên hiệp\nThành bang Losane (theo cốt truyện)",
+    "faction": "Tân liên hiệp\nThành bang Losane",
     "portrait": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59900-2.jpg",
     "searchKey": "billow",
     "damageType": null,
@@ -4973,7 +4970,7 @@
       "Nơi sinh: Chưa rõ",
       "Vai trò: Thợ săn kho báu",
       "Khác: Billow thường xuyên chìm trong nỗi tự trách về những trải nghiệm trong quá khứ. Lời thì thầm của hải quái khiến Billow rơi vào trạng thái ảo giác.",
-      "Bí mật: Billow dưới sự khống chế của hải quái đã từng tập kích Valhein và Bonnie. Tiếng hát của Dolia giúp Billow bình tĩnh lại. Billow và Ata đồng cảm với nỗi đau trong quá khứ của nhau."
+      "Bí mật: Billow dưới sự khống chế của hải quái đã từng tập kích valhein và bonnie. Tiếng hát của dolia giúp Billow bình tĩnh lại. Billow và ata đồng cảm với nỗi đau trong quá khứ của nhau."
     ],
     "lore": [
       "Billow and his two brothers were adopted by an old sailor in Lausanne since childhood, and lived with him on a treasure hunting ship as apprentices.",
@@ -5238,8 +5235,8 @@
         ],
         [
           "Giày hộ vệ",
-          "Áo choàng thần Ra",
           "Thương Longinus",
+          "Áo choàng thần Ra",
           "Giáp Gaia",
           "Thương khung kiếm",
           "Giáp cuồng nộ"
@@ -5260,7 +5257,7 @@
       "spells": [],
       "notes": [
         "Bộ trang bị full công vật lý cho Biron, tăng mạnh sát thương gây ra và có thể giao tranh đơn lẻ ổn định. Nếu gặp đấu sĩ đối phương là tướng gây sát thương vật lý thì đầu trận nên lên Giày hộ vệ để có một ít giáp rồi mới đổi giày từ giai đoạn giữa. Có thể lên Giày thuật sĩ để hồi chiêu nhanh hơn, nhưng cần cẩn trọng trước khả năng dồn khống chế của kẻ địch.",
-        "Bộ trang bị semi cho Biron giúp sinh tồn tốt hơn trong giao tranh tổng và có thể chủ động mở đầu giao tranh với một pha hất tung chuẩn xác sau khi dùng chiêu 2 cường hóa; lượng lá chắn dày khi dùng chiêu cuối cường hóa cũng có thể giúp Biron hứng chịu sát thương ổn định khi đứng ở tuyến trên. Nên đổi sang Giày kiên cường nếu kẻ địch có nhiều hiệu ứng khống chế. Có thể cân nhắc Khiên thất truyền nếu muốn làm chậm kẻ địch khi bị tấn công."
+        "Bộ trang bị semi cho Biron giúp sinh tồn tốt hơn trong giao tranh tổng và có thể chủ động mở đầu giao tranh với một pha hất tung chuẩn xác sau khi dùng chiêu 2 cường hóa; lượng lá chắn dày khi dùng chiêu cuối cường hóa cũng có thể giúp Biron hứng chịu sát thương ổn định khi đứng ở tuyến trên. Nên đổi sang Giày kiên cường nếu kẻ địch có nhiều hiệu ứng khống chế. Có thể cân nhắc lên Khiên thánh quang để tạo thêm lá chắn."
       ]
     },
     "balanceHistory": [],
@@ -5797,7 +5794,7 @@
       "Xạ thủ"
     ],
     "lane": "Đi rừng",
-    "faction": "Tháp quang minh",
+    "faction": "Tháp quang minh\nVương quốc Okka",
     "portrait": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0045a9d59dc140647f4fa67b446c732c5fc55919650441.jpg",
     "searchKey": "bright",
     "damageType": "Vật lý",
@@ -6027,18 +6024,14 @@
       "Bí mật: Khi Bright muốn giấu giếm điều gì, anh sẽ giấu hai tay sau lưng. Tửu lượng của Bright rất kém, thuộc dạng 1 chén lăn kềnh. Bright tuy rất đẹp trai nhưng các cô gái không nhìn rõ mặt anh bởi vì ánh sáng chói lòa tỏa ra."
     ],
     "lore": [
-      "Bright was born in Okka.",
-      "In winter, at the age of 6, he met Veda's original god, Edras for the first time.",
-      "Edras walks the earth as a spirit, searching for the truth of the world.",
-      "After accepting Edras as his mentor, Bright asked him why he pursued this truth. If a god could not find it, how could someone else?",
-      "Edras told him that no matter who a person is, as long as he starts to pursue it, he will find his own answer.",
-      "And so the two began to travel the mainland, searching for the truth.",
-      "Edras showed him the entire history of Athanor since its creation, but all Bright saw was suffering.",
-      "Bright did his best to lend everyone a helping hand, but he couldn't make everyone happy.",
-      "He did find the answer though:",
-      "Perhaps it should be the world that is corrected.",
-      "He turned his head and said to the light behind Edras, \"There is no need to pursue the truth. Rather, one should create the truth.\"",
-      "\"Make the world what we want it to be.\""
+      "Bright was born in the Kingdom of Okka. Little is known about his biological family or early childhood, although his story establishes that he was an orphan. His life took a significant turn during the winter when he was six years old. After receiving bread from a church, he was accidentally bumped into by someone who took the food from him. Rather than becoming upset over the loss, Bright thought that the bread might at least provide a meal for someone else. This small act of kindness caught the attention of Edras, the original god of Veda, who decided to take the boy under his guidance.",
+      "At the time, Edras existed in the form of a spirit and travelled across Athanor in search of the truth behind the world. Bright accepted him as his mentor and began accompanying him on his travels. Their journey was not simply one of exploration; Edras intended to show his young student the history of Athanor and allow him to understand the world for himself. Bright was naturally curious about his mentor's pursuit, questioning why a god would spend so much time searching for something he had yet to discover. Edras explained that the search for truth was not limited to any particular individual, and that anyone willing to pursue it could eventually find an answer of their own.",
+      "Throughout their travels, Edras showed Bright the history of Athanor, including the conflicts and hardships that had shaped its inhabitants. However, what stood out to Bright was not the achievements of great kingdoms or the accomplishments of powerful individuals, but the suffering experienced by ordinary people. He witnessed humans and beastfolk fighting over territory, while both populations faced the continual threat of monsters emerging from the Abyss. Famine and other disasters left communities struggling to survive, while relationships between members of different races were met with discrimination and persecution. Their mixed-race children were often abandoned, neglected or treated with contempt because of their origins.",
+      "He was particularly affected by the circumstances surrounding young people caught in the cycle of warfare. Rather than being allowed to grow up peacefully, many were pushed into conflicts between different nations and gradually lost themselves to the violence surrounding them. These experiences gave Bright a particularly critical view of the world and its established systems. Although he tried to help the people they encountered, he eventually realised that individual acts of kindness could only do so much. He could assist one person, but there would always be another suffering somewhere else.",
+      "This became the foundation of his personal philosophy. After witnessing so much suffering despite his attempts to help, Bright concluded that perhaps the world itself was what needed to change. He eventually told Edras that they should stop merely searching for the truth and instead create it themselves. Rather than accepting the world as it was, he wanted to establish one that reflected what he believed it should be. This idea would become central to his actions and ambitions, particularly his desire to bring an end to the conflicts that continued to plague Athanor.",
+      "Bright's training under Edras was far from easy. Edras guided him through numerous trials and difficulties, teaching him how to overcome the obstacles he encountered. His mentor's guidance played a considerable role in developing his abilities and preparing him for the responsibilities he would eventually take on. Bright inherited Edras's power and knowledge, although he remained human rather than becoming a god himself.",
+      "His journey eventually brought him into conflict with Lorion, who was referred to as the Incarnation of Darkness. Their confrontation formed the climax of the *Light & Shadow* storyline. Lorion constructed a chamber intended to use Violet and her necklace to open a portal and summon a god. Bright intervened to prevent his plans from succeeding, with the future of Athanor consequently depending on the outcome of their confrontation.",
+      "Bright's story also connects him to several other characters throughout the mainland. He eventually became involved with Violet and the Light Chaser Squad, becoming the final member to join their group. His encounters with Zata are particularly significant, as he has helped him regain control when his Abyssal power overwhelms him. His involvement with these characters demonstrates that his journey is no longer limited to the search for truth that originally began with Edras. He has become directly involved in the events and people whose futures he hopes to change."
     ],
     "trivia": [],
     "build": {
@@ -6459,7 +6452,7 @@
         "Tê tái"
       ],
       "notes": [
-        "Thời điểm Butterfly tỏ ra mạnh mẽ nhất là khi có thể liên tục tung chiêu cuối để ám sát tướng địch yếu máu, do đó hãy đảm bảo có ít nhất là 2 tầng nội tại trước khi vào giao tranh để thoải mái bay nhảy và vét mạng. Liềm đoạt mệnh giúp Butterfly có thêm tối đa 1.25 giây bất tử để vét mạng trước khi bị hạ gục, do đó nếu có thể xanh từ sớm thì hãy cố gắng tận dụng hết mức."
+        "Thời điểm Butterfly tỏ ra mạnh mẽ nhất là khi có thể liên tục tung chiêu cuối để ám sát tướng địch yếu máu, do đó hãy đảm bảo có ít nhất là 2 tầng nội tại trước khi vào giao tranh để thoải mái bay nhảy và vét mạng. Liềm đoạt mệnh giúp Butterfly có thêm tối đa 1.25 giây bất tử để vét mạng trước khi bị hạ gục, do đó nếu có thể xanh từ sớm thì hãy cố gắng tận dụng hết mức. Có thể lên Thánh kiếm để tận dụng khả năng gây sát thương chí mạng từ chiêu 2."
       ]
     },
     "balanceHistory": [],
@@ -6768,7 +6761,7 @@
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Kỹ sư máy móc",
       "Khác: Capheny cho rằng tóc buộc 2 lợn là kiểu tóc đẹp nhất trên thế giới. Vì ghét Hội ám hoàng nên Capheny rời khỏi quê hương.",
-      "Bí mật: Thầy của Capheny chính là ông già Moren. Ngoại trừ thiết kế súng ống, Capheny cũng có năng khiếu về cận chiến và mở khóa cửa. Vì có sở thích quái dị, Veres đã cứu Capheny khỏi bị truy nã một lần."
+      "Bí mật: Thầy của Capheny chính là ông già moren. Ngoại trừ thiết kế súng ống, Capheny cũng có năng khiếu về cận chiến và mở khóa cửa. Vì có sở thích quái dị, veres đã cứu Capheny khỏi bị truy nã một lần."
     ],
     "lore": [
       "“Boom!”",
@@ -7062,7 +7055,7 @@
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Chị đại Cú đêm",
       "Khác: Uy danh đầu lĩnh hắc bang của Celica không hề bị hàng xóm ghét bỏ. Celica luôn theo đuổi tình yêu hạnh phúc nhưng luôn thất bại.",
-      "Bí mật: Celica từng muốn sửa tên bang Quạ đen thành bang Dâu tây. Celica tửu lượng thấp nhất trong gia đình Moren thế nhưng là người thích uống rượu nhất. Celica tuy nóng tính nhưng luôn tha thứ cho sự tinh nghịch của Wisp."
+      "Bí mật: Celica từng muốn sửa tên bang Quạ đen thành bang Dâu tây. Celica tửu lượng thấp nhất trong gia đình moren thế nhưng là người thích uống rượu nhất. Celica tuy nóng tính nhưng luôn tha thứ cho sự tinh nghịch của wisp."
     ],
     "lore": [
       "\"Wow, I didn't think mom was serious when she told me I had a lil' sister who stayed with old Moren,\" said Brunhilda as she tried to pat Wisp's head. It was her way of trying to be friendly, though Wisp did not take too kindly to it.\" Don't touch me!\" Wisp's puffed cheeks clearly showed her dissatisfaction, and the sisters looked at each other in awkward silence.",
@@ -7541,18 +7534,18 @@
         [
           "Đại địa hồi huyết",
           "Giày hộ vệ",
+          "Khiên thánh quang",
           "Giáp Gaia",
-          "Giáp thống khổ",
-          "Khiên thất truyền",
-          "Phù chú trường sinh"
+          "Phù chú trường sinh",
+          "Khiên thất truyền"
         ]
       ],
       "badges": [
         "Canh gác",
-        "Bơm máu",
+        "Cứu viện",
         "Mộc giáp",
         "Hấp huyết",
-        "Siêu hồi máu"
+        "Shm"
       ],
       "spells": [
         "Cấp cứu",
@@ -7560,8 +7553,8 @@
         "Bộc phá"
       ],
       "notes": [
-        "Chaugnar có sẵn khả năng giải khống chế từ chiêu 2 và chiêu cuối, do đó Giày hộ vệ là lựa chọn ổn áp để đối đầu xạ thủ đối phương trong giai đoạn đầu; tuy nhiên vẫn có thể đổi sang Giày kiên cường nếu đối phương có cơ hội dồn quá nhiều khống chế cứng khi Chaugnar chưa kịp hồi chiêu, ví dụ như Gildur và Grakk - hai vị tướng bị khắc chế thẳng mặt bởi Chaugnar.",
-        "Ngất ngư có thể là phép bổ trợ hiệu quả để bù đắp việc Chaugnar thiếu khả năng khống chế cứng."
+        "Chaugnar có sẵn khả năng giải khống chế từ chiêu 2 và chiêu cuối, do đó Giày hộ vệ là lựa chọn ổn áp để đối đầu xạ thủ đối phương trong giai đoạn đầu; tuy nhiên vẫn có thể đổi sang Giày kiên cường nếu đối phương có cơ hội dồn quá nhiều khống chế cứng khi Chaugnar chưa kịp hồi chiêu. Có thể cân nhắc các trang bị thủ khác như Nham thuẫn tùy tình huống. Các vị tướng với khả năng khống chế siêu khó chịu như gildur hay ybneth sẽ phần nào bị khắc chế trước khả năng giải khống diện rộng của Chaugnar; đặc biệt khi gặp phải grakk bên đối phương, Chaugnar là con bài cực kỳ hoàn hảo để khắc chế hoàn toàn những cú kéo và hút liên tục từ hắn (miễn là đồng đội của bạn không lao ra trước mặt để bị kéo về và chết tức tưởi trong khi bạn không kịp tới để hóa giải).",
+        "Ngất ngư có thể là phép bổ trợ hiệu quả để bù đắp việc Chaugnar thiếu khả năng khống chế mạnh."
       ]
     },
     "balanceHistory": [],
@@ -8308,7 +8301,7 @@
       "Nơi sinh: Rừng nguyên sinh",
       "Vai trò: Thành viên Hội ám hoàng",
       "Khác: Dextra có khứu giác cực nhạy cảm, nhắm mắt cũng có thể ngửi ra là cái gì. Dextra luôn cố gắng tránh bị chảy máu khi giao tranh.",
-      "Bí mật: Mỗi đêm Dextra đều chờ Sinestrea ngủ ngon rồi mình mới đi ngủ. Dextra từng âm thầm đột nhập vào nhà cũ của Sinestrea để mang về tấm ảnh khi Sinestrea còn bé. Dextra mỗi năm đều cùng Sinestrea cầu nguyện cho những thân nhân đã chết."
+      "Bí mật: Mỗi đêm Dextra đều chờ sinestrea ngủ ngon rồi mình mới đi ngủ. Dextra từng âm thầm đột nhập vào nhà cũ của Sinestrea để mang về tấm ảnh khi cô còn bé. Dextra mỗi năm đều cùng Sinestrea cầu nguyện cho những thân nhân đã chết."
     ],
     "lore": [
       "Dextra is a half-elf.",
@@ -8356,7 +8349,7 @@
         "Bộc phá"
       ],
       "notes": [
-        "Bộ trang bị gợi ý cho Dextra đi đường đơn. Có thể cân nhắc các trang bị thủ như Khiên thất truyền hay Huân chương Troy để có thêm khả năng chống chịu.",
+        "Bộ trang bị gợi ý cho Dextra đi đường đơn. Có thể cân nhắc các trang bị thủ như khiên thất truyền hay huân chương Troy để có thêm khả năng chống chịu.",
         "Có thể lên nhánh chính Đấu khí và/hoặc nhánh phụ Tương phản.",
         "Mang theo phù hiệu trung tâm Tinh linh có thể giúp Dextra tận dụng tốt nội tại của mình."
       ]
@@ -8884,7 +8877,7 @@
       "Nơi sinh: Chưa rõ",
       "Vai trò: Công chúa nhân ngư lạc vào vùng đất lạ",
       "Khác: Dolia không hiểu về nhân tình thế thái nên cô thường xuyên làm ra những chuyện khiến người ta phải kinh ngạc. Dolia không chỉ dùng âm nhạc để biểu đạt cảm xúc mà cô còn dùng nó để thể hiện sức mạnh.",
-      "Bí mật: Dolia rất hiếu kỳ với những điều cô chưa biết nên cũng thường xuyên tấu hài nháo sự. Dolia rất thích truy tìm kho báu dưới đáy đại dương và thường chủ động cứu giúp những người bị nạn trên biển. Aoi và Dolia rất thân thiết với nhau và cùng chung lý tưởng."
+      "Bí mật: Dolia rất hiếu kỳ với những điều cô chưa biết nên cũng thường xuyên tấu hài nháo sự. Dolia rất thích truy tìm kho báu dưới đáy đại dương và thường chủ động cứu giúp những người bị nạn trên biển. aoi và Dolia rất thân thiết với nhau và cùng chung lý tưởng."
     ],
     "lore": [
       "Dolia wandered through the vast world, guarding the tranquility of the sea with her angelic voice. The sea was the embodiment of beauty and mystery, and it held a special attraction for the mermaid, Dolia did not venture into the interior of the continent, but instead traveled along the coast of Norman.",
@@ -8926,7 +8919,7 @@
       ],
       "spells": [],
       "notes": [
-        "Bộ trang bị giúp Dolia cải thiện khả năng gây sát thương, nhưng không quá đáng kể do sát thương của Dolia chủ yếu chỉ đến từ chiêu 1; tuy nhiên khả năng hồi máu của chiêu 2 có thể cải thiện rõ rệt.",
+        "Bộ trang bị đi trợ thủ giúp Dolia cải thiện khả năng gây sát thương từ chiêu 1 và hồi máu của chiêu 2. Chiêu cuối của cô nàng có thể giúp cho các đồng minh băng càn mạnh mẽ như zata, tachi hay maloch giao tranh cực khỏe khi có thêm một lần thi triển chiêu cuối của mình, do đó hãy phối hợp thật tốt.",
         "Lối lên đồ semi giúp Dolia tăng khả năng sống sót; có thể đổi sang các trang bị khác như Liệt hỏa thần khiên, phụ trợ hồi máu, Giày kiên cường hoặc Dây chuyền lục bảo.",
         "Có thể thay sang phù hiệu nhánh khác như Thánh châu giúp hồi chiêu cuối nhanh hơn, hoặc lên nhánh phụ Mật ngữ + Ma hỏa.",
         "Phù hiệu Rừng nguyên sinh giúp Dolia sống sót lâu hơn trong giao tranh; có thể đổi nhánh phụ sang Sung mãn + Ma hỏa/Hấp huyết."
@@ -9491,8 +9484,8 @@
       "Chiều cao: Chưa rõ",
       "Nơi sinh: Tháp quang minh",
       "Vai trò: Cường giả độc hành",
-      "Khác: Sau khi bị Volkath đánh một đòn chí mạng, Edras đã mất đi thân xác và bị hắc ám ăn mòn. Sau khi truyền rất nhiều quang minh thần lực cho Bright, Edras đã tình cờ phát hiện ra sự thật của hắc ám.",
-      "Bí mật: Edras vui mừng vì sự trưởng thành của Bright nhưng từ chối lời đề nghị giúp đỡ của cậu ta. Ma tộc hỗn mang e ngại Edras trở về nên không dám phát động tấn công quy mô lớn. Sau khi Edras trở về, anh từng xuất hiện tại điện Cloud; Ilumia là người duy nhất có mặt lúc đó."
+      "Khác: Sau khi bị volkath đánh một đòn chí mạng, Edras đã mất đi thân xác và bị hắc ám ăn mòn. Sau khi truyền rất nhiều quang minh thần lực cho Bright, Edras đã tình cờ phát hiện ra sự thật của hắc ám.",
+      "Bí mật: Edras vui mừng vì sự trưởng thành của bright nhưng từ chối lời đề nghị giúp đỡ của cậu ta. Ma tộc hỗn mang e ngại Edras trở về nên không dám phát động tấn công quy mô lớn. Sau khi Edras trở về, anh từng xuất hiện tại điện Cloud; ilumia là người duy nhất có mặt lúc đó."
     ],
     "lore": [],
     "trivia": [],
@@ -9529,8 +9522,8 @@
         "Tê tái"
       ],
       "notes": [
-        "Bộ trang bị đi đường đơn giúp Edras ở dạng thần có thể gây sát thương siêu bùng nổ bằng Thánh quang thần trảm và Thánh quang hủy diệt đồng thời có thể \"rút lõi\" công trình của đối phương vô cùng hiệu quả khi trong dạng ma nhờ lượng tốc đánh nhanh mang lại.",
-        "Edras không phải là một tướng có thể chủ động mở giao tranh tốt hay sống sót lâu dài trong giao tranh; vị trí đi rừng có thể là lựa chọn phù hợp hơn cho Thánh quang đạo sư giúp Edras giảm đi áp lực khi phải thường xuyên chạm mặt đối phương.",
+        "Bộ trang bị đi đường đơn giúp Edras ở dạng thần có thể gây sát thương siêu bùng nổ bằng Thánh quang thần trảm và Thánh quang hủy diệt đồng thời có thể phá trụ của đối phương vô cùng hiệu quả nhờ lượng tốc đánh mà dạng ma mang lại.",
+        "Edras không phải là một tướng có thể chủ động mở giao tranh tốt hay sống sót lâu dài trong giao tranh; vị trí đi rừng có thể là lựa chọn phù hợp hơn giúp Edras giảm đi áp lực khi phải thường xuyên chạm mặt đối phương.",
         "Đem theo phép bổ trợ mới Dịch chuyển sẽ khiến Edras trở nên cực kỳ khó chịu với kẻ địch khi liên tục xuất hiện ở những nơi khác nhau trên bản đồ để cắn trộm công trình của chúng ở trong dạng ma."
       ]
     },
@@ -9888,7 +9881,7 @@
       "Xạ thủ"
     ],
     "lane": "Đường Rồng",
-    "faction": "Tân liên hiệp",
+    "faction": "Tân liên hiệp\nMildar",
     "portrait": "https://lienquan.garena.vn/wp-content/uploads/2024/05/449789489494c0f108a3db5db3098e585bc98d17e666b1.jpg",
     "searchKey": "elsu",
     "damageType": "Vật lý",
@@ -10143,7 +10136,7 @@
       "Chiều cao: 180cm",
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Chiến binh Mildar",
-      "Khác: Hàng xóm của Elsu chính là Moren cùng Roxie. Thị lực và khả năng quan sát của Elsu cực kỳ ghê gớm.",
+      "Khác: Hàng xóm của Elsu chính là moren cùng roxie. Thị lực và khả năng quan sát của Elsu cực kỳ ghê gớm.",
       "Bí mật: Elsu mỗi năm đều giúp Roxie tổ chức sinh nhật và đây cũng là nguyện vọng của cha mẹ cô. Elsu từng bắn tỉa thổ phỉ và cứu lấy con tin từ trên đoàn tàu. Lễ hội Mildar không thể thiếu tiết mục đặc sắc của Elsu, bắn tỉa trong phạm vi 5 km."
     ],
     "lore": [
@@ -10172,18 +10165,10 @@
           "Nanh Fenrir",
           "Kiếm Fafnir",
           "Xạ Nhật Cung"
-        ],
-        [
-          "Giày du mục",
-          "Nanh Fenrir",
-          "Chùy băng sương",
-          "Diệt thần cung",
-          "Kiếm Fafnir",
-          "Giáp hộ mệnh"
         ]
       ],
       "badges": [
-        "Siêu hồi máu",
+        "Shm",
         "Uy áp",
         "Luyện kim",
         "Ma hỏa",
@@ -10193,9 +10178,8 @@
         "Tốc biến"
       ],
       "notes": [
-        "Bộ trang bị giúp cho Elsu tối ưu hóa giảm hồi chiêu để có thể thi triển nhiều Viễn trình kích nhất có thể; có thể đổi thành Giày du mục để đánh thường nhanh hơn.",
-        "Elsu có thể gây sát thương cực kỳ khổng lồ về cuối trận với một phát Viễn trình kích chuẩn xác khi trang bị Chùy băng sương, và nếu đổi trang bị xuyên giáp sang Diệt thần cung thì kết hợp với nội tại của chiêu 1 sẽ tạo nên 100% xuyên giáp vật lý, biến sát thương gây ra thành \"sát thương chuẩn\" màu đỏ tiễn kẻ địch thấp máu lên bảng trong một nốt nhạc.",
-        "Tuy nhiên đừng quên rằng Elsu vẫn có khả năng bắn thường, và hiệu ứng từ nội tại khiến đòn đánh thường của vị tướng này đau hơn nhiều so với hầu hết mọi tướng khác. Do đó về cuối trận vẫn nên bổ sung tốc đánh cho Elsu đề phòng không thể ngắm bắn, tiêu biểu là Kiếm Fafnir và Xạ nhật cung. Nếu lên Diệt thần cung thay cho Kiếm Muramasa, không nên lên quá sớm để tránh lãng phí tiềm năng mà Elsu có thể mang lại.",
+        "Bộ trang bị giúp cho Elsu tối ưu hóa giảm hồi chiêu để có thể thi triển nhiều Viễn trình kích nhất có thể; có thể đổi thành Giày du mục để đánh thường nhanh hơn. Chùy băng sương khi được kích hoạt sẽ bổ sung rất nhiều sát thương cho Viễn trình kích và kết hợp với Nanh Fenrir sẽ có thể cấu tới khoảng gần 4000 máu của kẻ địch nếu chúng đang thấp máu.",
+        "Tuy nhiên đừng quên rằng hiệu ứng từ nội tại khiến đòn đánh thường của vị tướng này đau hơn nhiều so với hầu hết mọi tướng khác. Do đó về cuối trận vẫn nên bổ sung tốc đánh cho Elsu đề phòng không thể ngắm bắn, tiêu biểu là Kiếm Fafnir và Xạ nhật cung. Nếu lên Diệt thần cung thay cho Kiếm Muramasa, không nên lên quá sớm để tránh lãng phí tiềm năng mà Elsu có thể mang lại.",
         "Nhờ nội tại chuyển hoá tỷ lệ chí mạng thành công vật lý của mình, Elsu có thể gây sát thương hiệu quả hơn hơn nếu mang theo một vài ngọc đỏ tăng tỷ lệ chí mạng thay vì mang theo toàn bộ 10 viên tăng công vật lý."
       ]
     },
@@ -10467,7 +10451,12 @@
       "Khác: Enzo ghét những ngày mưa vì nó che khuất quang minh. Những bức tranh máu của Enzo được flo cất kỹ giấu trong phòng riêng.",
       "Bí mật: Enzo luôn đề cao thi hành án như nghệ thuật và bất cứ thứ gì ngáng đường đều phải bị dập tắt. Enzo rất ít khi cười. Enzo bao giờ cũng là kẻ dậy sớm nhất ở Tháp quang minh."
     ],
-    "lore": [],
+    "lore": [
+      "Enzo is a native of Mt. Ophean who was brought up under the teachings of the Temple of Light from a young age. He was accepted into the Church because of his exceptional artistic ability and strong religious devotion. Throughout his early education, he proved himself to be a disciplined and capable student. Although he was naturally aloof and preferred keeping to himself, this did little to hinder his progress within the Church. His abilities and dedication eventually earned him a place among its most promising disciples.",
+      "Enzo developed two distinct reputations within the Temple. To the general public and its believers, he was an accomplished artist whose paintings were admired for the divine light seemingly present in every brushstroke. His artwork attracted considerable appreciation from those who regarded it as an expression of religious devotion. Within the Church, however, he also held a position as an inquisitor, carrying out investigations and dealing with those regarded as heretics or threats to the Temple.",
+      "His work as an inquisitor revealed a much darker aspect of his personality. Away from the admiration surrounding his paintings, Enzo developed an unusual fascination with violence and suffering. He began treating his work of punishment and execution as another form of artistic expression, finding an unsettling sense of satisfaction in the process. To him, the blood associated with his work became another colour on his palette, and he approached his victims with the same attention to detail that he would give to an ordinary painting.",
+      "This growing fascination eventually became a source of internal conflict. Enzo was deeply religious and had been taught the doctrines of the Temple since childhood. He therefore struggled to reconcile his enjoyment of violence with the principles he had been raised to uphold. He recognised that his tendencies seemed incompatible with the teachings of the Light and feared that such thoughts might be signs of the influence of the Abyss."
+    ],
     "trivia": [],
     "build": {
       "itemSets": [
@@ -10502,8 +10491,8 @@
       ],
       "spells": [],
       "notes": [
-        "Bộ trang bị gợi ý cho Enzo đi rừng mang lại tốc đánh cùng lượng công vật lý ổn định để bắt lẻ chủ lực kẻ địch.",
-        "Bộ trang bị gợi ý cho Enzo đi trợ thủ, lối chơi này sẽ hy sinh phần lớn khả năng gây sát thương để lấy độ chống chịu nhất định giúp Enzo lao lên tiền tuyến để tạo đột biến trong giao tranh tổng; chỉ cần làm nên một pha Tróc nã chuẩn xác và quật ngược chủ lực kẻ địch về, đồng đội của bạn sẽ lo liệu phần còn lại. Ngoài ra nội tại từ các trang bị Đại địa giúp hiệu ứng tăng tốc chạy và tốc đánh khi hạ và phụ hạ có thể được kích hoạt dễ dàng cho Enzo.",
+        "Bộ trang bị cho Enzo đi rừng mang lại tốc đánh cùng lượng công vật lý ổn định để bắt lẻ chủ lực kẻ địch.",
+        "Bộ trang bị gợi ý cho Enzo đi trợ thủ, lối chơi này sẽ hy sinh phần lớn khả năng gây sát thương để lấy độ chống chịu nhất định giúp Enzo lao lên tiền tuyến để tạo đột biến trong giao tranh tổng; chỉ cần làm nên một pha Tróc nã chuẩn xác và quật ngược chủ lực kẻ địch về, đồng đội của bạn sẽ lo liệu phần còn lại. Ngoài ra nội tại từ các trang bị phụ trợ giúp hiệu ứng cường hóa bản thân khi hạ và phụ hạ kẻ địch có thể được kích hoạt dễ dàng cho Enzo.",
         "Lối lên phù hiệu Rừng nguyên sinh với Du hiệp làm phù hiệu trung tâm là thứ cần thiết để cải thiện khả năng chống chịu của Enzo khi đi trợ thủ."
       ]
     },
@@ -11071,7 +11060,7 @@
         "Tê tái"
       ],
       "notes": [
-        "Bộ trang bị cho Errol đi đường đơn. Có thể đổi qua các trang bị khác như Thương khung kiếm hay Khiên thánh quang nhân dịp trang bị này cập bến. Nếu cần khả năng sinh tồn lâu dài trong giao tranh thì nên lên các trang bị thủ ở giai đoạn sau như Giáp Gaia hay Khiên thất truyền.",
+        "Bộ trang bị cho Errol đi đường đơn. Có thể đổi qua các trang bị khác mang thiên hướng semi như Thương khung kiếm hay Khiên thánh quang. Nếu cần khả năng sinh tồn lâu dài trong giao tranh thì nên lên các trang bị thủ ở giai đoạn sau như Giáp Gaia hay Khiên thất truyền.",
         "Bộ trang bị đi rừng cho Errol."
       ]
     },
@@ -11090,7 +11079,7 @@
       "Pháp sư"
     ],
     "lane": "Đường giữa",
-    "faction": "Chưa rõ",
+    "faction": "Vực hỗn mang (?)",
     "portrait": "https://lienquan.garena.vn/wp-content/uploads/2026/10/200x200.jpeg",
     "searchKey": "evita",
     "damageType": "Phép",
@@ -11196,7 +11185,10 @@
         "Tốc biến",
         "Ma chủng hắc ám"
       ],
-      "notes": []
+      "notes": [
+        "Bộ trang bị cho Evita đi đường giữa mang lại khả năng gây sát thương phép và hút máu phép ổn định, tung chiêu 2 chuẩn xác sẽ giúp gây sát thương bùng nổ lên kẻ địch. Chiêu cuối cũng là công cụ quan trọng để Evita sinh tồn trong giao tranh với khả năng gây sát thương duy trì cùng lượng lá chắn lớn, tuy nhiên do là pháp sư nên cần cẩn trọng trước những tướng sát thủ có ý định lao vào để kết liễu cô nàng.",
+        "Đem theo Thần quang có thể cải thiện khả năng gây sát thương, tuy nhiên cũng sẽ khiến Evita không bổ sung được lượng hút máu phép cần có."
+      ]
     },
     "balanceHistory": [],
     "sources": {
@@ -11752,7 +11744,7 @@
     ],
     "trivia": [
       "Florentino được mệnh danh là một trong những tướng lỗi nhất của Liên Quân Mobile; xuyên suốt từ khi ra mắt, vị tướng này đã trải qua khoảng gần 20 lần giảm sức mạnh, tuy nhiên sức mạnh khi vào tay người chơi có kỹ năng vẫn quá lớn và được coi là \"thước đo\" cho mọi vị tướng đấu sĩ khi đi đường với tên quý tộc này.",
-      "Mặt khác, nếu không biết \"múa Flo\" hoặc thường xuyên bị đè đường thì người chơi rất dễ trở thành tội đồ cho các tướng đồng minh."
+      "Mặt khác, nếu không biết múa hoặc thường xuyên bị đè đường thì người chơi rất dễ trở thành tội đồ cho các tướng đồng minh."
     ],
     "build": {
       "itemSets": [
@@ -12220,7 +12212,7 @@
       ],
       "notes": [
         "Bộ trang bị gợi ý cho Gildur đi đường giữa giúp gây sát thương bùng nổ đồng thời có thể gây khống chế cực kỳ khó chịu lên kẻ địch bằng Vụ nổ vàng và Vương quốc vàng, biến vị tướng này thành vị tướng hỗ trợ thứ 2 trong đội hình miễn là khi tung chiêu không bị ngắt.",
-        "Mặc dù lối chơi của Gildur đã thay đổi sau khi chỉnh sửa lại bộ kỹ năng, nhưng nếu đưa vị tướng này đi trợ thủ thì đừng quên lên các trang bị phụ trợ như hồi máu hay giải khống tùy vào đội hình kẻ địch.",
+        "Nếu đưa vị tướng này đi trợ thủ thì đừng quên lên các trang bị phụ trợ như hồi máu hay giải khống tùy vào đội hình kẻ địch.",
         "Tốc biến là công cụ hiệu quả để gây bất ngờ lên kẻ địch bằng việc thay đổi vị trí thi triển chiêu cuối khiến kẻ địch không có kháng hiệu ứng gần như không có cơ hội chạy thoát."
       ]
     },
@@ -12966,7 +12958,7 @@
       "Nơi sinh: Đảo Sương mù",
       "Vai trò: Đọa lạc giả",
       "Khác: Hayate rất tiết kiệm tiền. Nhiệm vụ chủ yếu của Hayate là thu thập tình báo nên biết nhiều chuyện bí mật.",
-      "Bí mật: Hayate thường nằm trên mái nhà ngắm sao đêm. Hayate bảo thủ cứng ngắc, cảm thấy khó chịu khi Airi mặc váy ngắn. Rất ghét bị phụ nữ trêu chọc, nhất là Veera."
+      "Bí mật: Hayate thường nằm trên mái nhà ngắm sao đêm. Hayate bảo thủ cứng ngắc, cảm thấy khó chịu khi airi mặc váy ngắn. Rất ghét bị phụ nữ trêu chọc, nhất là veera."
     ],
     "lore": [],
     "trivia": [],
@@ -12984,9 +12976,9 @@
           "Giày du mục",
           "Gươm sấm sét",
           "Liềm Đoạt Mệnh",
-          "Vô ảnh tiễn",
+          "Chùy băng sương",
           "Kiếm Fafnir",
-          "Chùy băng sương"
+          "Thương khung kiếm"
         ]
       ],
       "badges": [
@@ -14249,7 +14241,7 @@
       ],
       "spells": [],
       "notes": [
-        "Có thể thăng tiến sức mạnh bằng Ngọc đại pháp sư để lấy hồi máu và năng lượng khi lên cấp, thuận lợi hơn cho việc đảo đường đi gank."
+        "Có thể thăng tiến sức mạnh bằng Ngọc đại pháp sư để lấy hồi máu và năng lượng khi lên cấp, thuận lợi hơn cho việc đảo đường đi gank. Nếu đi trợ thủ thì đừng quên lên các trang bị phụ trợ."
       ]
     },
     "balanceHistory": [],
@@ -14852,9 +14844,7 @@
         "Tốc biến",
         "Gầm thét"
       ],
-      "notes": [
-        "Bộ trang bị đi đường giữa cho Jinna giúp bản thân có thể lao vào giữa đội hình kẻ địch mà vẫn đảm bảo an toàn cho bản thân với khả năng hút máu phép lớn."
-      ]
+      "notes": []
     },
     "balanceHistory": [],
     "sources": {
@@ -15532,8 +15522,8 @@
       "Chiều cao: 155cm",
       "Nơi sinh: Không rõ",
       "Vai trò: Học sinh Carano",
-      "Khác: Keera cười càng ngọt ngào thì chứng tỏ nàng càng tức giận. Keera không thể hiểu được vì sao Annette có ma thuật kém cỏi như thế.",
-      "Bí mật: Keera thường nửa đêm vụng trộm chui vào trong chăn của Sephera. Keera luôn muốn cất giấu đồ ngọt do Sephera làm nhưng toàn bị trộm mất. Keera đã từng được bạn học gửi thư tình dù họ chẳng quen biết cô."
+      "Khác: Keera cười càng ngọt ngào thì chứng tỏ nàng càng tức giận. Keera không thể hiểu được vì sao annette có ma thuật kém cỏi như thế.",
+      "Bí mật: Keera thường nửa đêm vụng trộm chui vào trong chăn của sephera. Keera luôn muốn cất giấu đồ ngọt do Sephera làm nhưng toàn bị trộm mất. Keera đã từng được bạn học gửi thư tình dù họ chẳng quen biết cô."
     ],
     "lore": [
       "A pair of black metallic scissors was entangled by two pink strands and dangled amid the flickering candle light.",
@@ -15611,7 +15601,7 @@
         "Tê tái"
       ],
       "notes": [
-        "Bộ trang bị cho Keera trong vai trò đi rừng mang lại lượng công phép cùng tốc đánh lớn; chỉ cần tung chiêu 1 trúng vào chủ lực kẻ địch là có thể nhanh chóng kết liễu nạn nhân, đặc biệt là để khắc chế trực diện khả năng miễn nhiễm sát thương vật lý của Stuart. Nếu cần khả năng xuyên giáp phép có thể lên Mặt nạ ma quái (và nâng cấp lên Trượng hỗn mang nếu cần thiết).",
+        "Bộ trang bị cho Keera trong vai trò đi rừng mang lại lượng công phép cùng tốc đánh lớn; chỉ cần tung chiêu 1 trúng vào chủ lực kẻ địch là có thể nhanh chóng kết liễu nạn nhân, đặc biệt là để khắc chế trực diện khả năng miễn nhiễm sát thương vật lý của stuart. Nếu cần khả năng xuyên giáp phép có thể lên Mặt nạ ma quái (và nâng cấp lên Trượng hỗn mang nếu cần thiết).",
         "Trước khi vào giao tranh hãy thi triển sẵn chiêu cuối và tận dụng khi chiêu gần hết hiệu lực để ra đòn và có 2 lần tung chiêu 1 và chiêu 2.",
         "Ma chú giúp Keera tối đa hóa sát thương gây ra, còn Thánh thuẫn sẽ mang lại lá chắn cùng hút máu phép nếu chẳng may bị tấn công."
       ]
@@ -15882,10 +15872,10 @@
       ],
       "notes": [
         "Bộ trang bị gợi ý cho Kil'Groth đi đường đơn. Vị tướng này cần càng nhiều tốc đánh và tỷ lệ chí mạng càng tốt để thi triển các đòn đánh thường liên tục, do đó hãy ưu tiên các trang bị này như thể bạn đang chơi một vị tướng xạ thủ. Tuy nhiên lối trang bị này cũng sẽ dẫn đến hệ quả là Kil'Groth rất mỏng manh, do đó nếu muốn giao tranh lâu dài thì nên lên thêm một vài trang bị gia tăng khả năng sống sót cho hắn, ví dụ như Giáp Gaia, Khiên thất truyền hay Thương khung kiếm.",
-        "Hoặc bạn có thể lựa chọn một lối chơi khác, mặc dù có thể gọi là tương đối cục súc: đẩy trụ. Không cần thiết phải lên đồ thủ, chỉ cần chăm chỉ farm lính và một vài quái nhỏ rồi lăm le từng công trình của đối phương nhân lúc chúng không để ý. Tuy nhiên hãy đảm bảo đồng đội của bạn có thể tự sống sót với lối chơi này vì phần lớn thời gian bạn sẽ không có mặt trong giao tranh tổng.",
+        "Hoặc bạn có thể lựa chọn một lối chơi khác, mặc dù có thể gọi là tương đối \"súc vật\": đẩy trụ. Không cần thiết phải lên đồ thủ, chỉ cần chăm chỉ farm lính và một vài quái nhỏ rồi lăm le từng công trình của đối phương nhân lúc chúng không để ý. Tuy nhiên hãy đảm bảo đồng đội của bạn có thể tự sống sót với lối chơi này vì phần lớn thời gian bạn sẽ không có mặt trong giao tranh tổng.",
         "Bộ trang bị gợi ý cho Kil'Groth đi rừng. Vẫn tương tự như đi đường đơn, hãy ưu tiên chăm chỉ farm quái rừng và mục tiêu lớn thay vì giao tranh mù quáng. Khi đạt đủ điểm cộng dồn công vật lý từ nội tại (ví dụ tầm 80-100) cộng thêm lượng tỷ lệ chí mạng ổn định từ trang bị thì bạn có thể đẩy trụ lén hoặc thoải mái bắt lẻ vào những kẻ địch kém cơ động của đối phương nhờ chiêu cuối mang lại khả năng miễn khống.",
         "Có thể xoay phù hiệu nhánh phụ sang Tương phản + Xuyên tâm hoặc Siêu hồi máu + Thợ săn.",
-        "Đem theo phép bổ trợ mới Dịch chuyển có thể giúp lối chơi đẩy trụ lén của Kil'Groth hiệu quả hơn."
+        "Đem theo Dịch chuyển có thể giúp lối chơi đẩy trụ lén của Kil'Groth hiệu quả hơn."
       ]
     },
     "balanceHistory": [],
@@ -17074,7 +17064,7 @@
       "Nơi sinh: Tháp quang minh",
       "Vai trò: Chủ điện Gospel",
       "Khác: Lauriel rất thích những sinh vật mà trên cơ thể có hoa văn phù chú. Lauriel là bán thần dễ thân cận nhất nhưng nàng tuyệt không dung tha cho kẻ không tuân thủ quy tắc.",
-      "Bí mật: Tính cách của Ilumia và Lauriel khác nhau rất lớn nhưng cả 2 cùng nhất trí về lập trường khi đối đầu với Vực hỗn mang. Lauriel từng mượn danh nghĩa Rouie để mời cơm mọi người nhằm giúp Rouie hòa vào quần chúng. Lauriel là một trong số ít người được Alice mời dự tiệc."
+      "Bí mật: Tính cách của ilumia và Lauriel khác nhau rất lớn nhưng cả 2 cùng nhất trí về lập trường khi đối đầu với Vực hỗn mang. Lauriel từng mượn danh nghĩa rouie để mời cơm mọi người nhằm giúp Rouie hòa vào quần chúng. Lauriel là một trong số ít người được alice mời dự tiệc."
     ],
     "lore": [],
     "trivia": [],
@@ -18290,7 +18280,7 @@
       "Nơi sinh: Vương quốc Norman",
       "Vai trò: Hắc ma pháp sư",
       "Khác: Lorion rất thích tìm ra những thiên tài ma pháp và dạy dỗ họ. Lorion vốn đã chết từ trước; hiện tại hắn chính là hiện thân của hắc ma thạch thành tinh kết hợp lại cùng với tàn hồn của mình.",
-      "Bí mật: Trong lòng Lorion, darcy vẫn là đệ tử hắn cảm thấy ưu tú nhất. Lorion coi Iggy như truyền nhân kế thừa hắc ma pháp của hắn. Lorion đã xem qua nhật ký của Keera và darcy để hy vọng hiểu thêm về họ."
+      "Bí mật: Trong lòng Lorion, darcy vẫn là đệ tử hắn cảm thấy ưu tú nhất. Lorion coi iggy như truyền nhân kế thừa hắc ma pháp của hắn. Lorion đã xem qua nhật ký của keera và darcy để hy vọng hiểu thêm về họ."
     ],
     "lore": [
       "The real Lorion died long ago from his injuries in his fight with D’Arcy. The current Lorion was reincarnated by a strange shard of black magic. It, no, he, inherited Lorion’s years of knowledge and strong black magic. He also knew why he was alive: he would take over the world, and he knew how to do it. This was his purpose.",
@@ -18322,8 +18312,7 @@
       ],
       "notes": [
         "Bộ trang bị cho Lorion đem lại khả năng gây sát thương lẫn hồi phục cực kỳ ổn định ngay từ đầu game. Lorion cần có kỹ năng nhất định để thành thạo cách combo và điều khiển hắc lôi cầu, đặc biệt là canh chuẩn vị trí và thời điểm Bão từ trường bùng nổ để hất tung nhiều tướng địch nhất có thể và tạo đột biến trong giao tranh. Thời gian khống chế của chiêu này là 1.25 giây và đặc biệt không thể bị trừ đi bởi chỉ số kháng hiệu ứng, do đó kẻ địch nếu không có khả năng miễn khống sẽ rất khó chạy thoát toàn vẹn sau khi trúng chiêu.",
-        "Có thể thay bằng phù hiệu nhánh Ma hỏa + Cường công để cải thiện sát thương, nhưng sẽ khá mạo hiểm nếu chấp nhận việc không có Quả cầu băng sương ở đầu trận.",
-        "Lối chơi của Lorion xoay quanh hồi máu liên tục, do đó mang theo ngọc hút máu phép sẽ là lựa chọn tốt giúp cải thiện khả năng này."
+        "Có thể thay bằng phù hiệu nhánh Ma hỏa + Cường công để cải thiện sát thương, nhưng sẽ khá mạo hiểm nếu chấp nhận việc không có Quả cầu băng sương ở đầu trận."
       ]
     },
     "balanceHistory": [
@@ -18800,7 +18789,7 @@
       "Nơi sinh: Vương quốc Rồng",
       "Vai trò: Chiến binh Vương quốc Rồng",
       "Khác: Lữ Bố vốn là 1 võ sĩ. Lữ Bố rất thuần khiết nên hay bị diaochan trêu cho đỏ mặt.",
-      "Bí mật: Cư dân của Vương quốc Rồng trước khi thi đấu võ nghệ sẽ điêu khắc tượng của Lữ Bố để cầu được bảo hộ. Lữ Bố xấu hổ khi diaochan đọc lại kịch bản sến sẩm về câu chuyện của hai người trước mặt chàng. Lữ Bố đang chờ Qi tái xuất để nện nàng 1 trận nữa cho thỏa thích."
+      "Bí mật: Cư dân của Vương quốc Rồng trước khi thi đấu võ nghệ sẽ điêu khắc tượng của Lữ Bố để cầu được bảo hộ. Lữ Bố xấu hổ khi Điêu Thuyền đọc lại kịch bản sến sẩm về câu chuyện của hai người trước mặt chàng. Lữ Bố đang chờ qi tái xuất để nện nàng 1 trận nữa cho thỏa thích."
     ],
     "lore": [
       "\"You submit? How dare you submit!\"",
@@ -18814,9 +18803,7 @@
     ],
     "trivia": [
       "Lữ Bố và Điêu Thuyền được xác nhận trong Liên Quân Mobile là tình nhân với nhau kể từ những ngày đầu hai vị tướng này ra mắt, tương tự như những diễn biến trong Tam quốc diễn nghĩa viết về hai nhân vật lịch sử này.",
-      "Trong Vương Giả Vinh Diệu cũng có sự xuất hiện của Lữ Bố và Điêu Thuyền và cũng có thể coi là tình nhân với nhau; tuy nhiên phiên bản LQM của hai vị tướng này, Maloch và Lauriel, trớ trêu thay lại đứng về hai phe đối lập nhau, lần lượt là Vực hỗn mang và Tháp quang minh.",
-      "Lữ Bố hiện đang là một vị tướng khá yếu trong các meta gần đây của LQM; người chơi thường bàn luận rằng nếu sửa lại bộ kỹ năng giống với Tào Tháo thì có thể đưa vị chiến thần này quay trở lại.",
-      "Cụ thể, chiêu cuối của Tào Tháo mang đến hiệu ứng khá đặc biệt là khi trúng càng nhiều tướng địch thì bản thân sẽ tăng thêm càng nhiều máu tối đa; và đặc biệt khi trong thời gian cường hóa thì đánh thường cường hóa và chiêu 2 của Tào Tháo sẽ tung thêm một đòn xung kích nữa (chỉ gây 50% sát thương) đồng thời giúp Tào Tháo liên tục nhận thêm lượt đánh thường cường hóa."
+      "Trong Vương Giả Vinh Diệu cũng có sự xuất hiện của Lữ Bố và Điêu Thuyền và cũng có thể coi là tình nhân với nhau; tuy nhiên phiên bản LQM của hai vị tướng này, Maloch và Lauriel, trớ trêu thay lại đứng về hai phe đối lập nhau, lần lượt là Vực hỗn mang và Tháp quang minh."
     ],
     "build": {
       "itemSets": [
@@ -18852,8 +18839,7 @@
       ],
       "notes": [
         "Bộ trang bị gợi ý cho Lữ Bố trong vai trò đi rừng; có thể xoay sang các trang bị khác như Rìu Leviathan hay Giáp Gaia để tăng thêm chống chịu, hoặc lên thẳng Thương xuyên phá nếu ưu tiên sát thương.",
-        "Bộ trang bị gợi ý cho Lữ Bố đi đường đơn, tuy nhiên không còn quá phù hợp với bộ kỹ năng như hiện tại. Có thể cân nhắc các trang bị khác để tăng thêm một chút chống chịu, hoặc đem theo Thương khung kiếm để cân bằng giữa sát thương và sinh tồn.",
-        "Lữ Bố là một vị tướng cần phải ra chiêu liên tục, do đó phù hiệu Ma tính là phù hợp nhất với tên chiến thần này."
+        "Bộ trang bị gợi ý cho Lữ Bố đi đường đơn. Có thể cân nhắc các trang bị khác để tăng thêm một chút chống chịu, hoặc đem theo Thương khung kiếm để cân bằng giữa sát thương và sinh tồn."
       ]
     },
     "balanceHistory": [],
@@ -19128,7 +19114,7 @@
       "Nơi sinh: Tháp quang minh",
       "Vai trò: Tướng quân ma tộc",
       "Khác: Maloch cảm thấy cánh của mình rất oai phong cho nên giữ gìn rất cẩn thận. Maloch đã nhận lời giao đấu của tất cả những thống lĩnh Vực hỗn mang nhưng hắn chưa từng thất bại trận nào.",
-      "Bí mật: Tuy Maloch không thừa nhận nhưng nghĩ đến Airi hắn vẫn thấy hơi run sợ. Maloch cất giữ rất nhiều đao kiếm, trong đó gồm có cả thanh Quỷ kiếm của Volkath trao tặng. Dựa vào lòng Veera khiến Maloch ngủ ngon lành."
+      "Bí mật: Tuy Maloch không thừa nhận nhưng nghĩ đến airi hắn vẫn thấy hơi run sợ. Maloch cất giữ rất nhiều đao kiếm, trong đó gồm có cả thanh Quỷ kiếm của volkath trao tặng. Dựa vào lòng veera khiến Maloch ngủ ngon lành."
     ],
     "lore": [
       "\"Torture brings suffering, and suffering brings power.\"",
@@ -19479,8 +19465,8 @@
         "Tê tái"
       ],
       "notes": [
-        "Bộ trang bị gợi ý cho Marja đi đường đơn giúp gia tăng tốc đánh cho bản thân. Chỉ cần nối dây vào kẻ địch bằng chiêu 2 là Marja có thể spam đánh thường và cấu rỉa cực kỳ khó chịu cũng như có thể đẩy trụ cực nhanh; còn đối phương sẽ không thể làm gì trước việc bản thân liên tục bị hút công vật lý và công phép. Một số vị tướng khi đối đầu vẫn có thể chống lại việc bị nối dây như dịch chuyển ra khỏi phạm vi của chiêu, chẳng hạn như Ryoma với 2 lần lướt cùng sải tay tương đối dài; hoặc lấy hồi máu và giáp ảo bù lại lượng máu bị cấu rỉa như Biron với bộ kỹ năng đáp ứng cả hai điều trên. Chiêu cuối và chiêu 1 đặt ở vị trí thích hợp chính là công cụ quan trọng để tẩu thoát khỏi giao tranh nếu chẳng may có quá nhiều tướng địch tấn công.",
-        "Bộ trang bị đi rừng cho Marja. Hoặc cũng có thể mang theo để đi đường đơn với Gươm Loki lên ở giai đoạn giữa sau khi có Thập tự kiếm. Hai lần Trừng trị có thể mang lại lợi thế cho đồng đội trong việc kiểm soát mục tiêu quan trọng.",
+        "Bộ trang bị cho Marja đi đường đơn giúp gia tăng tốc đánh cho bản thân. Chỉ cần nối dây vào kẻ địch bằng chiêu 2 là Marja có thể spam đánh thường và cấu rỉa cực kỳ khó chịu cũng như có thể đẩy trụ cực nhanh; còn đối phương sẽ không thể làm gì trước việc bản thân liên tục bị hút công vật lý và công phép. Một số vị tướng khi đối đầu vẫn có thể chống lại việc bị nối dây như dịch chuyển ra khỏi phạm vi của chiêu, chẳng hạn như ryoma với 2 lần lướt cùng sải tay tương đối dài; hoặc lấy hồi máu và giáp ảo bù lại lượng máu bị cấu rỉa như biron với bộ kỹ năng đáp ứng cả hai điều trên. Chiêu cuối và chiêu 1 đặt ở vị trí thích hợp chính là công cụ quan trọng để tẩu thoát khỏi giao tranh nếu chẳng may có quá nhiều tướng địch tấn công.",
+        "Bộ trang bị đi rừng cho Marja.",
         "Mang theo Thánh thuẫn giúp Marja có thể nhận được lượng hút máu phép lớn khi phù hiệu này kích hoạt, tạo thời cơ để phản công.",
         "Lối chơi của Marja xoay quanh việc đánh thường liên tục, do đó nên mang theo càng nhiều ngọc tốc đánh càng tốt."
       ]
@@ -20615,7 +20601,7 @@
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Kỹ sư vũ khí",
       "Khác: Văn hóa rượu của Tân liên hiệp ảnh hưởng rất lớn đến Moren. Sau khi nắm giữ nguyên lý cổ đại, kỹ thuật chế tạo của Moren ngày càng được nâng cao.",
-      "Bí mật: Moren cùng Slimz từng là bạn làm ăn rất tốt. Những thần binh lợi khí trên đại lục Athanor có rất nhiều cái do Moren chế tạo ra. Làm sao để quản lý tốt đám nhóc trong nhà chính là điều mà Moren luôn đau đầu."
+      "Bí mật: Moren cùng slimz từng là bạn làm ăn rất tốt. Những thần binh lợi khí trên đại lục Athanor có rất nhiều cái do Moren chế tạo ra. Làm sao để quản lý tốt đám nhóc trong nhà chính là điều mà Moren luôn đau đầu."
     ],
     "lore": [],
     "trivia": [],
@@ -20631,7 +20617,7 @@
         ]
       ],
       "badges": [
-        "Siêu hồi máu",
+        "Shm",
         "Thợ săn",
         "Luyện kim",
         "Tương phản",
@@ -21013,7 +20999,7 @@
         "Tê tái"
       ],
       "notes": [
-        "Bộ trang bị cho Murad đi đường đơn mang lại giảm hồi chiêu lẫn lượng công vật lý lớn. Chiêu cuối Ảo ảnh trảm là thứ làm nên tên tuổi của vị tướng này và do đó Murad cần nhiều giảm hồi chiêu nhất có thể ngay từ giai đoạn sớm để có thể spam chiêu 1 mà vẫn giữ lại cộng dồn nội tại, sau đó nhanh tay thi triển chiêu cuối để cấu rỉa kẻ địch và giữ lại chiêu 2 nếu có thể để né chiêu kẻ địch trước hoặc sau khi dùng chiêu cuối; đặc biệt khi phải đối đầu với những vị tướng cùng đường cần lao vào áp sát kẻ địch như flo thì Murad là công cụ khắc chế hoàn hảo khi có thể liên tục để bóng ở xa rồi lao vào Ảo ảnh trảm khiến tên đấu sĩ này khó lòng làm được gì.",
+        "Bộ trang bị cho Murad đi đường đơn mang lại giảm hồi chiêu lẫn lượng công vật lý lớn. Chiêu cuối Ảo ảnh trảm là thứ làm nên tên tuổi của vị tướng này và do đó Murad cần nhiều giảm hồi chiêu nhất có thể ngay từ giai đoạn sớm để có thể spam chiêu 1 mà vẫn giữ lại cộng dồn nội tại, sau đó nhanh tay thi triển chiêu cuối để cấu rỉa kẻ địch và giữ lại chiêu 2 nếu có thể để né chiêu kẻ địch trước hoặc sau khi dùng chiêu cuối; đặc biệt khi phải đối đầu với những vị tướng cùng đường cần lao vào áp sát kẻ địch như flo thì Murad là công cụ khắc chế hoàn hảo khi có thể liên tục để bóng ở xa rồi lao vào xả chiêu cuối và giựt về khiến tên đấu sĩ này khó lòng làm được gì.",
         "Bộ trang bị cho Murad đi rừng, có bùa xanh dưới chân giúp Murad giảm áp lực khi cần phải có nhiều giảm hồi chiêu ngay từ giai đoạn đầu và có thể tập trung vào khả năng gây sát thương mạnh mẽ. Có thể lên Phức hợp kiếm để nhanh tay tung đòn đánh thường cường hóa sau khi lướt giúp cải thiện sát thương cho Murad.",
         "Có thể lên Cố thủ để tránh bị kẻ địch tận dụng thời cơ và dồn khống chế vào Murad."
       ]
@@ -21312,8 +21298,8 @@
       "Chiều cao: 183cm",
       "Nơi sinh: Norman",
       "Vai trò: Tướng quân ma tộc",
-      "Khác: Nakroth rất ghét kẻ nào ồn ào thô lỗ. Nakroth biết rõ vẻ bất cần của Zephys chỉ là biểu hiện bề ngoài.",
-      "Bí mật: Thứ Nakroth thích ăn nhất vẫn là bánh hoa hồng của thành Rosenberg. Nakroth ghét sự ồn ào đến mức từng đề cập với Veera cấm đi bộ vào nửa đêm ở Vực hỗn mang. Nakroth rất ghét bị người khác chạm vào."
+      "Khác: Nakroth rất ghét kẻ nào ồn ào thô lỗ. Nakroth biết rõ vẻ bất cần của zephys chỉ là biểu hiện bề ngoài.",
+      "Bí mật: Thứ Nakroth thích ăn nhất vẫn là bánh hoa hồng của thành Rosenberg. Nakroth ghét sự ồn ào đến mức từng đề cập với veera cấm đi bộ vào nửa đêm ở Vực hỗn mang. Nakroth rất ghét bị người khác chạm vào."
     ],
     "lore": [
       "Nakroth was born in a valley in the Kingdom of Norman. Compared to the fertile central plain and the economically prosperous western coast, the valley was an isolated rural backwater. Despite being born into a noble family, Nakroth was a country boy through and through. Back then, little Nak was still unaware that he was different from others born into a noble family.",
@@ -21694,7 +21680,7 @@
       "Chiều cao: 168cm",
       "Nơi sinh: Vực hỗn mang",
       "Vai trò: Đọa lạc giả",
-      "Khác: Nhờ Veera mà Natalya mới được giải thoát khỏi giam cầm của Tháp quang minh. Sau khi tiến vào Vực hỗn mang, cho đến giờ Natalya vẫn luôn hóng tin bộ tộc của nàng.",
+      "Khác: Nhờ veera mà Natalya mới được giải thoát khỏi giam cầm của Tháp quang minh. Sau khi tiến vào Vực hỗn mang, cho đến giờ Natalya vẫn luôn hóng tin bộ tộc của nàng.",
       "Bí mật: Môi trường Vực hỗn mang rất thích hợp cho Độc nha thú của Natalya sinh trưởng. Natalya thường xuyên hừ lên một bài đồng dao; đó chính là bài hát ru con trong tộc của nàng hay hát. Natalya thường xuyên cùng Veera thưởng thức trà chiều."
     ],
     "lore": [],
@@ -21715,8 +21701,7 @@
         "Tốc biến"
       ],
       "notes": [
-        "Bộ trang bị giúp Natalya cấu rỉa và cò quay trong giao tranh cùng khả năng hút máu phép mạnh mẽ đến từ Quyền trượng Rhea giúp hồi phục nhanh chóng. Có thể đổi Gươm hiền triết sang Ma pháp trường bào hoặc Trượng hỗn mang để tăng xuyên giáp phép tức thì. Băng nhẫn Skadi có thể được thay thế bởi Sách truy hồn nếu đối phương có khả năng hồi phục mạnh.",
-        "Phù hiệu trung tâm Thánh thuẫn giúp Natalya tăng mạnh hút máu phép để phản kích trong giao tranh tổng."
+        "Bộ trang bị giúp Natalya cấu rỉa và cò quay trong giao tranh cùng khả năng hút máu phép mạnh mẽ đến từ Quyền trượng Rhea giúp hồi phục nhanh chóng. Có thể đổi Gươm hiền triết sang Ma pháp trường bào hoặc Trượng hỗn mang để tăng xuyên giáp phép tức thì. Băng nhẫn Skadi có thể được thay thế bởi Sách truy hồn nếu đối phương có khả năng hồi phục mạnh."
       ]
     },
     "balanceHistory": [],
@@ -22034,8 +22019,7 @@
       "notes": [
         "Bộ trang bị phổ biến nhất của Ngộ Không khi đi rừng giúp Mỹ Hầu Vương nổ chí mạng mạnh mẽ, tuy nhiên sẽ tương đối yếu ở đầu trận và do đó nên tập trung farm tiền thay vì giao tranh mù quáng. Mang theo Giày Hermes sẽ giúp Ngộ Không đảo đường nhanh hơn; nếu kẻ địch nhiều tướng máu mỏng có thể cân nhắc Thương xuyên phá hoặc thậm chí có thể hy sinh xuyên giáp để lên Nanh Fenrir nếu bạn tự tin vào vận may nổ chí mạng của mình.",
         "Đem Ngộ Không lên Đường Caesar có thể giảm áp lực đặt lên người chơi và giúp tập trung farm vàng dễ dàng đồng thời có thể đánh tay đôi tương đối tốt (nếu nổ chí mạng liên tục). Cần lưu ý Ngộ Không bản chất là một tướng sát thủ và do đó rất mỏng manh, không nên chủ động lao vào mở đầu giao tranh tổng kể cả khi có đủ chí mạng đi nữa.",
-        "Phù hiệu phổ biến nhất cho Ngộ Không dù là đi rừng hay đi đường đơn. Có thể thay thế các phù hiệu nhánh phụ thành Cố thủ và/hoặc Xuyên tâm.",
-        "Trừng trị là phép bổ trợ cần thiết khi đi rừng; nếu đi đường có thể cầm Tốc biến để tháo chạy hoặc rút ngắn khoảng cách với mục tiêu."
+        "Có thể thay thế các phù hiệu nhánh phụ thành Cố thủ và/hoặc Xuyên tâm."
       ]
     },
     "balanceHistory": [],
@@ -23134,7 +23118,7 @@
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Giáo viên Carano",
       "Khác: Paine là giáo viên Carano duy nhất khiến người khác nghe tên mà phải sợ vỡ mặt. Paine là người nghiện nhất những buổi trà chiều.",
-      "Bí mật: Paine từng bị đồn gây ra cái chết cho vô số người, nhưng đó là tin vịt. darcy nhận được sự tin cậy của Paine nhờ khả năng thẩm âm tốt. Paine coi thường khả năng thẩm mỹ và khiếu tinh tế của Dirak."
+      "Bí mật: Paine từng bị đồn gây ra cái chết cho vô số người, nhưng đó là tin vịt. darcy nhận được sự tin cậy của Paine nhờ khả năng thẩm âm tốt. Paine coi thường khả năng thẩm mỹ và khiếu tinh tế của dirak."
     ],
     "lore": [
       "“Sound of piano keys”",
@@ -23222,8 +23206,7 @@
       "notes": [
         "Bộ trang bị cho Paine trong vai trò đi rừng mang lại công phép cùng tốc đánh lớn giúp bắt lẻ chủ lực kẻ địch dễ dàng, đặc biệt là để khắc chế trực diện khả năng miễn nhiễm sát thương vật lý của Stuart. Nếu kẻ địch ít giáp phép có thể dừng lại ở Mặt nạ ma quái. Có thể thay thế Sách thánh bằng Vương miện Hecate để tăng mạnh công phép, đổi lại Paine sẽ rất mỏng manh.",
         "Paine cũng có thể được trọng dụng ở đường tà thần và đường giữa, đặc biệt ở các bậc hạng cao. Tuy nhiên đừng quên rằng do là tướng sát thủ, việc mù quáng lao vào giao tranh với chiêu cuối nếu kẻ địch tập trung đông có thể trở thành con dao hai lưỡi: hoặc chúng sẽ nằm xuống, hoặc Paine sẽ tự tiễn mình lên bảng đếm số trong chớp mắt.",
-        "Ma chú giúp Paine tối đa hóa sát thương gây ra, còn Thánh thuẫn sẽ mang lại lá chắn cùng hút máu phép nếu chẳng may bị tấn công.",
-        "Trừng trị là phép bổ trợ không thể thiếu khi đi rừng; nếu đi đường trên hoặc đường giữa thì có thể lên Bộc phá."
+        "Ma chú giúp Paine tối đa hóa sát thương gây ra, còn Thánh thuẫn sẽ mang lại lá chắn cùng hút máu phép nếu chẳng may bị tấn công."
       ]
     },
     "balanceHistory": [
@@ -24664,8 +24647,7 @@
         "Bộ trang bị đi trợ thủ cho Richter với Đại địa ma nhãn vừa soi tầm nhìn vừa mở giao tranh cho đồng đội. Có thể tiết kiệm với Tim Incubus nếu kẻ địch không có khả năng hồi phục quá mạnh mẽ.",
         "Lối lên đồ semi hiệu quả cho Richter đi đường đơn, đúng chất công thủ toàn diện.",
         "Phù hiệu trung tâm Du hiệp cùng lối lên đồ nhiều máu sẽ khiến Richter gây sát thương bùng nổ. Trói buộc cũng là một lựa chọn tốt cho vị tướng này.",
-        "Có thể chọn giữa bảng ngọc nhiều công vật lý và xuyên giáp để Richter đúng chất đấu sĩ, hoặc lên nhiều máu giúp sống sót lâu hơn.",
-        "Tốc biến là công cụ hiệu quả để bắt lẻ hoặc mở giao tranh bất ngờ bằng 2 lần Chặt & chém chuẩn xác, tận dụng hiệu ứng hất tung của gươm đỏ mang lại."
+        "Có thể chọn giữa bảng ngọc nhiều công vật lý và xuyên giáp để Richter đúng chất đấu sĩ, hoặc lên nhiều máu giúp sống sót lâu hơn."
       ]
     },
     "balanceHistory": [],
@@ -24735,6 +24717,7 @@
         "icon": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c86300a463a31a080d075cc95f363ea5eb1401d102031.png",
         "effects": [
           "Phép",
+          "Lá chắn",
           "Chuyển hóa"
         ]
       }
@@ -26130,8 +26113,8 @@
       "Chiều cao: 169cm",
       "Nơi sinh: Vương quốc Norman",
       "Vai trò: Ma pháp sư",
-      "Khác: Sephera thường ngủ nướng đến mức tới muộn buổi họp trong Ma pháp nghị viện. Sephera rất thích làm đồ ngọt nên mỗi người đều được nàng cho 1 phần, riêng Dirak được 2 phần.",
-      "Bí mật: Sephera luôn nghĩ rằng darcy đáng yêu nhất là khi nghiêm túc nhưng nàng không nói ra. Sephera chăm sóc Keera ngỗ ngược rất chu đáo. Nơi cư trú của Sephera chính là một cái hồ to khủng có chứa nhiều loại cá kỳ quái."
+      "Khác: Sephera thường ngủ nướng đến mức tới muộn buổi họp trong Ma pháp nghị viện. Sephera rất thích làm đồ ngọt nên mỗi người đều được nàng cho 1 phần, riêng dirak được 2 phần.",
+      "Bí mật: Sephera luôn nghĩ rằng darcy đáng yêu nhất là khi nghiêm túc nhưng nàng không nói ra. Sephera chăm sóc keera ngỗ ngược rất chu đáo. Nơi cư trú của Sephera chính là một cái hồ to khủng có chứa nhiều loại cá kỳ quái."
     ],
     "lore": [],
     "trivia": [],
@@ -27604,7 +27587,7 @@
     ],
     "lore": [],
     "trivia": [
-      "Trình Giảo Kim, bản gốc của Taara ở Liên Quân Mobile, hiện chưa có mặt tại Honor of Kings Global."
+      "Bản gốc của Taara là Trình Giảo Kim hiện chưa có mặt tại Honor of Kings Global."
     ],
     "build": {
       "itemSets": [
@@ -27942,8 +27925,8 @@
         "Bộc phá"
       ],
       "notes": [
-        "Bộ trang bị gợi ý cho Tachi đi rừng, mang lại khả năng công thủ toàn diện mà vẫn đảm bảo sát thương ổn định.",
-        "Bộ trang bị gợi ý cho Tachi đi trợ thủ."
+        "Bộ trang bị cho Tachi đi rừng, mang lại khả năng công thủ toàn diện mà vẫn đảm bảo sát thương ổn định. Chiêu cuối của Tachi là công cụ mở giao tranh rất mạnh và nếu tận dụng tốt, thậm chí nếu có dolia để hồi lại chiêu này thì có thể tạo đột biến lớn và phá tan đội hình kẻ địch.",
+        "Bộ trang bị cho Tachi đi trợ thủ."
       ]
     },
     "balanceHistory": [
@@ -28533,7 +28516,7 @@
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Xạ thủ song luân",
       "Khác: Teeri là sĩ quan tình báo trong cơ cấu Quang minh gián điệp. So với việc dùng đôi mắt nhìn thấu, Teeri thích người khác chủ động thổ lộ hơn.",
-      "Bí mật: Khi rảnh rỗi, Teeri sẽ về bên cạnh cha mẹ nuôi vvà làm 1 thần chức thực tập. Có lúc Teeri sẽ ra ngoài cùng Tiểu đội ánh sáng để làm nhiệm vụ. Teeri không thể nhìn thấu tâm can của một số người, đơn cử là Ilumia."
+      "Bí mật: Khi rảnh rỗi, Teeri sẽ về bên cạnh cha mẹ nuôi và làm 1 thần chức thực tập. Có lúc Teeri sẽ ra ngoài cùng Tiểu đội ánh sáng để làm nhiệm vụ. Teeri không thể nhìn thấu tâm can của một số người, đơn cử là ilumia."
     ],
     "lore": [
       "Teeri was born into a poor family that lived in the Free Federation. Despite being the youngest child in the family, she was shunned by her parents and neighbors for her innate pair of starry eyes and empathic abilities. Only her siblings were willing to take care of her. Yet, her biological parents sold her to a married couple who yearned for a child of their own and resided in the Kingdom of Okka. Under the meticulous care of her adoptive parents, Teed grew up carefree. During her visit to the kingdom, Lauriel discovered the talented Teeri and brought her back to Veda to be made into an agent",
@@ -28566,9 +28549,7 @@
       "spells": [
         "Tốc biến"
       ],
-      "notes": [
-        "Bộ trang bị giúp cho Teeri tối đa hóa sát thương gây ra về giai đoạn giữa và cuối game, một khi có từ 3 món trang bị trở lên thì cô nàng chỉ cần chọn vị trí phù hợp và kích hoạt Xạ nhật cung sẽ khiến đánh thường cường hóa gây sát thương khổng lồ lên các kẻ địch nếu chúng đứng quá gần nhau; nếu chúng đứng thẳng hàng với nhau hoặc với lính và trụ thì sẽ còn ác mộng hơn nữa."
-      ]
+      "notes": []
     },
     "balanceHistory": [],
     "sources": {
@@ -29800,8 +29781,7 @@
         "Suy nhược"
       ],
       "notes": [
-        "Bộ trang bị chống chịu phù hợp cho một vị tướng cần lao vào giữa kẻ địch và đã có sẵn khả năng miễn nhiễm khống chế như Toro. Đại địa ma nhãn cũng có thể được sử dụng để soi tầm nhìn và cấu máu kẻ địch trước khi giao tranh tổng. Bạn vẫn có thể lên Giày kiên cường nếu muốn chơi an toàn trước khả năng dồn khống chế của đối phương.",
-        "Hai phù hiệu nhánh Canh gác và Cố thủ có thể giúp ích cho Toro nếu chẳng may hết chiêu mà bị dồn khống chế."
+        "Bộ trang bị chống chịu phù hợp cho một vị tướng cần lao vào giữa kẻ địch và đã có sẵn khả năng miễn nhiễm khống chế như Toro. Đại địa ma nhãn cũng có thể được sử dụng để soi tầm nhìn và cấu máu kẻ địch trước khi giao tranh tổng. Bạn vẫn có thể lên Giày kiên cường nếu muốn chơi an toàn trước khả năng dồn khống chế của đối phương."
       ]
     },
     "balanceHistory": [],
@@ -31090,7 +31070,7 @@
       "Nơi sinh: Tháp quang minh",
       "Vai trò: Tướng quân ma tộc",
       "Khác: Vẻ đẹp của Veera không phù hợp với quan niệm thẩm mỹ của Tháp quang minh. Khi phẫn nộ, Veera thường cười mỉm để che giấu.",
-      "Bí mật: Veera có thể nói là tri kỷ của Mganga trong lĩnh vực hắc ma pháp, hắn học được không ít từ nàng. Veera thường cùng Marja bàn chuyện đạo dưỡng sinh. Veera biết Volkath dùng Maloch để kiềm chế mình nhưng nàng nguyện ý như vậy."
+      "Bí mật: Veera có thể nói là tri kỷ của mganga trong lĩnh vực hắc ma pháp, hắn học được không ít từ nàng. Veera thường cùng marja bàn chuyện đạo dưỡng sinh. Veera biết volkath dùng maloch để kiềm chế mình nhưng nàng nguyện ý như vậy."
     ],
     "lore": [],
     "trivia": [],
@@ -31116,9 +31096,7 @@
         "Tốc biến"
       ],
       "notes": [
-        "Bộ trang bị giúp Veera sốc sát thương mạnh mẽ trong những pha bắt lẻ kẻ địch. Nếu không tận dụng tốt khả năng núp bụi và bắt lẻ chủ lực sẽ rất khó chơi trong giai đoạn về sau một khi đối phương đã có đủ chống chịu.",
-        "Veera có sẵn giảm giáp phép từ chiêu 2, do đó phù hiệu nhánh Bí quyết sẽ là lựa chọn phù hợp hơn.",
-        "Tốc biến là công cụ cần thiết để tiếp cận mục tiêu một cách bất ngờ và dồn sát thương."
+        "Bộ trang bị giúp Veera sốc sát thương mạnh mẽ trong những pha bắt lẻ kẻ địch. Nếu không tận dụng tốt khả năng núp bụi và bắt lẻ chủ lực sẽ rất khó chơi trong giai đoạn về sau một khi đối phương đã có đủ chống chịu."
       ]
     },
     "balanceHistory": [],
@@ -31412,7 +31390,7 @@
       "Nơi sinh: Liên bang tự do",
       "Vai trò: Thành viên Hội ám hoàng",
       "Khác: Tầng hầm của Veres trưng bày đủ các loại vũ khí cổ quái. Kẻ mò qua tóc Veres đều bị nàng chém đứt tay.",
-      "Bí mật: Veres rất ghét nghe người khác khen Amily, nhất là nghe từ Quillen. Nhìn bề ngoài Veres và Thorne có vẻ hòa thuận, kỳ thật cả 2 đều khinh thường nhau. Mỗi một đời bạn trai của Veres đều có chút gì đó giống với Quillen."
+      "Bí mật: Veres rất ghét nghe người khác khen Amily, nhất là nghe từ quillen. Nhìn bề ngoài Veres và thorne có vẻ hòa thuận, kỳ thật cả 2 đều khinh thường nhau. Mỗi một đời bạn trai của Veres đều có chút gì đó giống với Quillen."
     ],
     "lore": [
       "“Who is this who summons me?” The silence of the shadows is broken by a seductive voice.",
@@ -31819,7 +31797,7 @@
       "Chiều cao: 168cm",
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Lính đánh thuê",
-      "Khác: Violet bị viêm màng túi, hay tìm Valhein và Butterfly để mượn tiền. Violet thường dùng tiền kiếm được từ nhiệm vụ để giúp đỡ những đồng đội già khó khăn.",
+      "Khác: Violet bị viêm màng túi, hay tìm valhein và butterfly để mượn tiền. Violet thường dùng tiền kiếm được từ nhiệm vụ để giúp đỡ những đồng đội già khó khăn.",
       "Bí mật: Violet thi thoảng lại kể cho Butterfly nghe về những mẩu chuyện thú vị hồi còn là học sinh. Tửu lượng của Violet rất tốt, thường nhiều lần chuốc Valhein say mèm rồi đỡ về nhà. Thời gian học trong học viện quân sự là lúc mà Violet cảm thấy vui vẻ nhất."
     ],
     "lore": [],
@@ -32111,7 +32089,7 @@
       "Nơi sinh: Tháp quang minh",
       "Vai trò: Ma vương",
       "Khác: Mái tóc dài của Volkath mỗi ngày đều tốn nhiều thời gian để chải chuốt. Trong quá khứ, Volkath là kẻ được vạn người kính ngưỡng ở Tháp quang minh.",
-      "Bí mật: Volkath có dục vọng chiếm hữu cực mạnh đối với Marja. Volkath lợi dụng Maloch để kìm hãm lại dã tâm của Veera. Volkath và Ilumia là kẻ thù không đội trời chung."
+      "Bí mật: Volkath có dục vọng chiếm hữu cực mạnh đối với marja. Volkath lợi dụng maloch để kìm hãm lại dã tâm của veera. Volkath và ilumia là kẻ thù không đội trời chung."
     ],
     "lore": [],
     "trivia": [],
@@ -32346,7 +32324,7 @@
       "Xạ thủ"
     ],
     "lane": "Đường Rồng",
-    "faction": "Tân liên hiệp",
+    "faction": "Tân liên hiệp\nMildar",
     "portrait": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3a7fe63c79a26ea789064ea3361781f5aec0b6084aa01.jpg",
     "searchKey": "wisp",
     "damageType": "Vật lý",
@@ -32503,8 +32481,8 @@
       "Chiều cao: 120cm",
       "Nơi sinh: Tân liên hiệp",
       "Vai trò: Kỹ sư máy móc",
-      "Khác: Wisp từng phá hỏng rất nhiều đồ vật trong phòng thí nghiệm. Wisp nghịch đến nỗi cũng khiến Max đau đầu.",
-      "Bí mật: Wisp và Celica từng được gửi nuôi tại nhà Moren. Vì Wisp bị sâu răng nên Moren cấm cô bé ăn kẹo. Wisp có đôi găng tay quý giá; đó là món quà tặng cho cô bé mà Capheny mang về từ Kazell."
+      "Khác: Wisp từng phá hỏng rất nhiều đồ vật trong phòng thí nghiệm. Wisp nghịch đến nỗi cũng khiến max đau đầu.",
+      "Bí mật: Wisp và celica từng được gửi nuôi tại nhà moren. Vì Wisp bị sâu răng nên Moren cấm cô bé ăn kẹo. Wisp có đôi găng tay quý giá; đó là món quà tặng cho cô bé mà capheny mang về từ Kazell."
     ],
     "lore": [],
     "trivia": [],
@@ -32530,8 +32508,7 @@
         "Tốc biến"
       ],
       "notes": [
-        "Bộ trang bị hiệu quả cho Wisp với Xạ nhật cung giúp tăng tầm đánh thường; chỉ cần được bảo kê thì cô bé có thể xả cả tấn sát thương trong giao tranh tổng sau khi dùng chiêu 1 hợp lý.",
-        "Tinh linh sẽ cải thiện sát thương đầu ra của Wisp hơn nữa với sát thương chuẩn liên tục từ phù hiệu này."
+        "Bộ trang bị hiệu quả cho Wisp với Xạ nhật cung giúp tăng tầm đánh thường; chỉ cần được bảo kê thì cô bé có thể xả cả tấn sát thương trong giao tranh tổng sau khi dùng chiêu 1 hợp lý."
       ]
     },
     "balanceHistory": [],
@@ -33313,8 +33290,7 @@
       ],
       "notes": [
         "Bộ trang bị giúp Y'bneth gia tăng khả năng chống chịu cho bản thân trong giao tranh lại có thể soi tầm nhìn và đốt máu kẻ địch. Tùy tình huống có thể đổi sang hồi huyết hoặc mở trói.",
-        "Có thể đổi sang phù hiệu trung tâm Trói buộc.",
-        "Tốc biến có thể giúp Y'bneth mở giao tranh cực tốt với một pha Thiên nhiên vỗ về bất ngờ."
+        "Có thể đổi sang phù hiệu trung tâm Trói buộc."
       ]
     },
     "balanceHistory": [],
@@ -34856,8 +34832,7 @@
         "Gầm thét"
       ],
       "notes": [
-        "Bộ trang bị giúp Zata bay thẳng vào tuyến sau kẻ địch mà vẫn giữ được an toàn cho bản thân với lượng giáp và giáp phép từ Băng nhẫn Skadi; nếu có đồng đội tốt như Dolia thì 2 lần Thiên dực có thể gây áp lực cực kỳ mạnh mẽ lên chủ lực đối phương. Có thể tính đến Quyền trượng Rhea để tăng cường khả năng hút máu phép cho bản thân.",
-        "Phù hiệu Thánh châu giúp Zata hồi chiêu cuối nhanh hơn ở giai đoạn đầu trận và Thánh thuẫn giúp vị tướng này sinh tồn tốt hơn."
+        "Bộ trang bị giúp Zata bay thẳng vào tuyến sau kẻ địch mà vẫn giữ được an toàn cho bản thân với lượng giáp và giáp phép từ Băng nhẫn Skadi; nếu có đồng đội tốt như Dolia thì 2 lần Thiên dực có thể gây áp lực cực kỳ mạnh mẽ lên chủ lực đối phương. Có thể tính đến Quyền trượng Rhea để tăng cường khả năng hút máu phép cho bản thân."
       ]
     },
     "balanceHistory": [],
