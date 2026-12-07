@@ -2172,6 +2172,14 @@
         "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/56302.png",
         "thumb": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3053612head.jpg",
         "splash": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53612.jpg"
+      },
+      {
+        "index": 10,
+        "name": "Aoi Đại chiến đỉnh cao",
+        "shortName": "Đại chiến đỉnh cao",
+        "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/53613.png",
+        "thumb": "https://lienquan.garena.vn/wp-content/uploads/2026/12/3053613head.jpg",
+        "splash": "https://lienquan.garena.vn/wp-content/uploads/2026/12/53613.jpg"
       }
     ],
     "stats": [
@@ -8022,7 +8030,7 @@
       "itemSets": [
         [
           "Giày phù thủy",
-          "Trượng bùng nổ",
+          "Gươm tận thế",
           "Vương miện Hecate",
           "Sách thánh",
           "Quyền trượng Rhea",
@@ -8055,7 +8063,7 @@
         "Tê tái"
       ],
       "notes": [
-        "Bộ trang bị đi đường giữa cho D'Arcy giúp cải thiện công phép và hút máu phép; có thể lên Gươm tận thế giúp bản thân có thể nổ sát thương đánh thường khổng lồ sau khi tung chiêu 1, tạo nên một pha \"nhất dương chỉ\" đích thực. Không chỉ sát thương đơn lẻ, đặt Ma trận thứ nguyên ở vị trí hợp lý rồi kết hợp với Lập phương thứ nguyên cường hóa khiến nó nổ ngay khi kẻ địch bị cưỡng chế kéo về ma trận cũng sẽ tạo nên sát thương diện rộng bùng nổ, miễn là kẻ địch không có khả năng miễn khống để ngăn bản thân không bị kéo về ma trận. Có thể cân nhắc các trang bị khác như Giày thuật sĩ để lấy giảm hồi chiêu, Mặt nạ ma quái / Ma pháp trường bào / Trượng hỗn mang để tăng xuyên giáp phép hoặc Ngọc đại pháp sư để tăng cường khả năng sinh tồn.",
+        "Bộ trang bị đi đường giữa cho D'Arcy giúp cải thiện công phép và hút máu phép; lên Gươm tận thế giúp bản thân có thể nổ sát thương đánh thường khổng lồ sau khi tung chiêu 1, tạo nên một pha \"nhất dương chỉ\" đích thực. Không chỉ sát thương đơn lẻ, đặt Ma trận thứ nguyên ở vị trí hợp lý rồi kết hợp với Lập phương thứ nguyên cường hóa khiến nó nổ ngay khi kẻ địch bị cưỡng chế kéo về ma trận cũng sẽ tạo nên sát thương diện rộng bùng nổ, miễn là kẻ địch không có khả năng miễn khống để ngăn bản thân không bị kéo về ma trận. Có thể cân nhắc các trang bị khác như Giày thuật sĩ để lấy giảm hồi chiêu, Mặt nạ ma quái / Ma pháp trường bào / Trượng hỗn mang để tăng xuyên giáp phép hoặc Ngọc đại pháp sư để tăng cường khả năng sinh tồn.",
         "Bộ trang bị đi rừng cho D'Arcy."
       ]
     },
@@ -27130,6 +27138,14 @@
         "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/17408.png",
         "thumb": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301748head.jpg",
         "splash": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17408.jpg"
+      },
+      {
+        "index": 9,
+        "name": "Stuart Đại chiến đỉnh cao",
+        "shortName": "Đại chiến đỉnh cao",
+        "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/53613.png",
+        "thumb": "https://lienquan.garena.vn/wp-content/uploads/2026/12/3017410head.jpg",
+        "splash": "https://lienquan.garena.vn/wp-content/uploads/2026/12/17410.jpg"
       }
     ],
     "stats": [],
@@ -27883,7 +27899,7 @@
       "Chiều cao: 183cm",
       "Nơi sinh: Đảo Sương mù",
       "Vai trò: Chiến thần Đảo Sương mù",
-      "Khác: Tachi khi nói chuyện thường trích dẫn thơ ca khiến cho mọi người rất khó hiểu. Tachi không cần phải ăn để sống, chỉ là ngẫu nhiên ăn cùng bạn bè cho vui; nhưng anh cực ghét ăn cà.",
+      "Khác: Tachi khi nói chuyện thường trích dẫn thơ ca khiến cho mọi người rất khó hiểu. Tachi không cần phải ăn để sống, chỉ là ngẫu nhiên ăn cùng bạn bè cho vui; nhưng anh cực ghét ăn cá.",
       "Bí mật: Tachi có 3 phần giống với ninja đời đầu của đảo. Toái long nha chính là thanh đao chế tạo từ răng của Thái cổ long. Hồ lô rượu của Tachi là món quà nhận được từ các ninja."
     ],
     "lore": [],
@@ -32893,6 +32909,14 @@
         "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/14911.png",
         "thumb": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3014911head.jpg",
         "splash": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14911.jpg"
+      },
+      {
+        "index": 12,
+        "name": "Xeniel Đại chiến đỉnh cao",
+        "shortName": "Đại chiến đỉnh cao",
+        "rarityIcon": "https://dl.ops.kgvn.garenanow.com/hok/SkinLabel/53613.png",
+        "thumb": "https://lienquan.garena.vn/wp-content/uploads/2026/12/3014912head.jpg",
+        "splash": "https://lienquan.garena.vn/wp-content/uploads/2026/12/14912.jpg"
       }
     ],
     "stats": [
