@@ -9521,6 +9521,11 @@
         "Cường công",
         "Ma chú",
         "Tương phản",
+        "Xuyên tâm",
+        "Ám kích",
+        "Sinh tồn",
+        "Du hiệp",
+        "Tương phản",
         "Xuyên tâm"
       ],
       "spells": [
@@ -11488,7 +11493,8 @@
       "\"What is life? Being happy of course!\""
     ],
     "trivia": [
-      "Mặc dù Kíp nổ là công cụ gây sát thương rất hiệu quả của Fennik, nó lại có thể bị xóa đi bởi Thanh tẩy trước khi kịp thời phát nổ, do đó hãy chú ý nếu gặp phải những tướng bên đối phương lên phép bổ trợ này, chẳng hạn như hayate và lauriel."
+      "Mặc dù chiêu 1 Kíp nổ là công cụ gây sát thương rất hiệu quả của Fennik, nó lại có thể bị xóa đi bởi các phụ trợ hóa giải khống chế hoặc phép bổ trợ Thanh tẩy trước khi kịp thời phát nổ, do đó hãy chú ý nếu gặp phải những tướng bên đối phương lên phép bổ trợ này, chẳng hạn như hayate và lauriel.",
+      "Khi cộng dồn đủ 4 dấu ấn để kích nổ, sát thương của chiêu này được tính là sát thương đánh thường, nhưng nếu giữ tối đa 3 dấu ấn và để nổ tự nhiên thì sát thương này lại được tính là sát thương chiêu thức. Do đó bạn có thể tận dụng điều này để đẩy trụ nhanh chóng khi chơi Fennik, vì công trình chỉ giới hạn sát thương nhận phải ở con số 1000 nếu nó đến từ đòn đánh thường."
     ],
     "build": {
       "itemSets": [
